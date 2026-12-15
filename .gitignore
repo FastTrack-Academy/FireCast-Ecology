@@ -1,0 +1,27 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Heavy raw caches & per-fire full raster stacks (regenerable via scripts 02, 03, 05-08;
+# ready-to-model processed tables & 235k stratified 90m pixel sample ARE tracked in data/processed/)
+data/raw/
+data/interim/*_grids/
+*.tmp
+
+# Intermediate print HTML (final PDF, interactive HTML & standalone SVGs ARE tracked in docs/)
+docs/handover_report_print.html
+
+# Next.js web platform build & dependency caches
+web/node_modules/
+web/.next/
+web/out/
+web/*.tsbuildinfo
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alberta Wildfire &amp; Biodiversity Resilience — Unified Visual Blueprint &amp; Roadmap</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    svg text { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    .tab-btn[data-active="true"] {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .layer-card[data-selected="true"] {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary) 28%, transparent);
+    }
+    .pixel-cell {
+      transition: transform 120ms ease, opacity 180ms ease;
+    }
+    .pixel-cell:hover {
+      transform: scale(1.08);
+      z-index: 10;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 space-y-5">
+
+    <!-- ========================================================= -->
+    <!-- UNIFIED HEADER + LIVE STAGE PROGRESS BAR                  -->
+    <!-- ========================================================= -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div class="space-y-1 min-w-0">
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="px-2 py-0.5 rounded-full font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">BDC 2026 Unified Blueprint</span>
+            <span class="px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">314 Alberta Fires (2020–2026) · 4.37M ha · 90 m Cube</span>
+          </div>
+          <h1 class="text-lg sm:text-xl font-bold tracking-tight">
+            Wildfire Behavior Regimes → Ecosystem Recovery &amp; Biodiversity Resilience
+          </h1>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+            Fused visual guide combining our <strong>connected schematic figures</strong>, <strong>interactive data &amp; model explorers</strong>, and <strong>current stage / next TODOs</strong>.
+          </p>
+        </div>
+        <div class="flex flex-col items-end gap-1.5 text-xs shrink-0">
+          <span class="px-2.5 py-1 rounded-lg border font-semibold" style="border-color: var(--warning); background: color-mix(in srgb, var(--warning) 16%, transparent); color: var(--warning);">
+            Current Stage: Ready for Phase 3 (HMM + Pixel Bridge)
+          </span>
+          <span class="text-[var(--muted-foreground)]">Data Foundation: <strong>100% Complete</strong> (Phases 1 &amp; 2 Done)</span>
+        </div>
+      </div>
+
+      <!-- Compact 6-Phase Visual Progress Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-6 gap-2 text-xs">
+        <div class="p-2 rounded-lg border bg-[var(--content)]" style="border-color: var(--success);">
+          <div class="flex items-center justify-between font-bold" style="color: var(--success);"><span>Phase 1</span><span>✓</span></div>
+          <div class="truncate text-[var(--foreground)] font-medium mt-0.5">Fire &amp; Weather</div>
+        </div>
+        <div class="p-2 rounded-lg border bg-[var(--content)]" style="border-color: var(--success);">
+          <div class="flex items-center justify-between font-bold" style="color: var(--success);"><span>Phase 2</span><span>✓</span></div>
+          <div class="truncate text-[var(--foreground)] font-medium mt-0.5">Ecology &amp; Caribou</div>
+        </div>
+        <div class="p-2 rounded-lg border-2 bg-[var(--content)]" style="border-color: var(--warning);">
+          <div class="flex items-center justify-between font-bold" style="color: var(--warning);"><span>Phase 3</span><span>NEXT</span></div>
+          <div class="truncate text-[var(--foreground)] font-medium mt-0.5">12h HMM + Bridge</div>
+        </div>
+        <div class="p-2 rounded-lg border border-[var(--border)] bg-[var(--background)] opacity-80">
+          <div class="flex items-center justify-between font-bold text-[var(--muted-foreground)]"><span>Phase 4</span><span>TODO</span></div>
+          <div class="truncate text-[var(--muted-foreground)] mt-0.5">XGBoost + BRPI</div>
+        </div>
+        <div class="p-2 rounded-lg border border-[var(--border)] bg-[var(--background)] opacity-80">
+          <div class="flex items-center justify-between font-bold text-[var(--muted-foreground)]"><span>Phase 5</span><span>TODO</span></div>
+          <div class="truncate text-[var(--muted-foreground)] mt-0.5">FireCast-Eco Web</div>
+        </div>
+        <div class="p-2 rounded-lg border border-[var(--border)] bg-[var(--background)] opacity-80">
+          <div class="flex items-center justify-between font-bold text-[var(--muted-foreground)]"><span>Phase 6</span><span>TODO</span></div>
+          <div class="truncate text-[var(--muted-foreground)] mt-0.5">Paper &amp; Poster</div>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex overflow-x-auto gap-2 pt-2 border-t border-[var(--border)] whitespace-nowrap" role="tablist">
+        <button data-tab="design" data-active="true"
+          class="tab-btn px-3.5 py-2 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-semibold cursor-pointer transition">
+          1. Study Design + Fig 1
+        </button>
+        <button data-tab="data" data-active="false"
+          class="tab-btn px-3.5 py-2 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-semibold cursor-pointer transition bg-[var(--content)] text-[var(--foreground)]">
+          2. Data Integration + Fig 2
+        </button>
+        <button data-tab="model" data-active="false"
+          class="tab-btn px-3.5 py-2 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-semibold cursor-pointer transition bg-[var(--content)] text-[var(--foreground)]">
+          3. Model Feed + Fig 3 &amp; Sim
+        </button>
+        <button data-tab="roadmap" data-active="false"
+          class="tab-btn px-3.5 py-2 rounded-lg border border-[var(--border)] text-xs sm:text-sm font-semibold cursor-pointer transition bg-[var(--content)] text-[var(--foreground)]">
+          4. Current Stage &amp; Next TODOs
+        </button>
+      </nav>
+    </header>
+
+    <!-- ========================================================= -->
+    <!-- TAB 1: STUDY DESIGN + FIGURE 1 FLOWCHART                  -->
+    <!-- ========================================================= -->
+    <section id="panel-design" class="space-y-4">
+
+      <!-- Core Question Banner -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5">
+        <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)] mb-1">Core Research Premise</div>
+        <p class="text-sm sm:text-base font-medium leading-relaxed">
+          <span class="font-bold" style="color: var(--chart-1);">Not every burned hectare is ecologically equal.</span>
+          Between 2020 and 2026, wildfires burned <strong>4.37 million ha</strong> across Alberta—including <strong>1.65M ha of threatened Boreal Caribou range</strong> and <strong>1.96M ha of federal Species-at-Risk Critical Habitat</strong>.
+          We test whether <strong>12-hour fire behavior regimes (HMM)</strong>—not just total fire size—explain <strong>severe burn damage</strong>, <strong>failed forest recovery</strong>, and <strong>loss of wildlife refugia</strong>, guiding conservation agencies on <em>where to restore first</em>.
+        </p>
+      </div>
+
+      <!-- FIGURE 1 SVG -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold">Figure 1 · Overall Study Design &amp; Research Logic Flow</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Connected visual flowchart from open satellite &amp; ecological data → 2-stage AI → conservation triage.</p>
+          </div>
+          <button onclick="downloadSVG('svg-fig1', 'Figure1_Study_Design.svg')" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs font-semibold cursor-pointer hover:border-[var(--primary)]">
+            ↓ Export SVG
+          </button>
+        </div>
+
+        <div class="w-full overflow-x-auto rounded-xl border border-[var(--border)] bg-[var(--background)] p-3">
+          <svg id="svg-fig1" viewBox="0 0 1120 430" class="w-full min-w-[820px] h-auto" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--muted-foreground)" />
+              </marker>
+              <marker id="arr-p" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--chart-1)" />
+              </marker>
+              <marker id="arr-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--chart-2)" />
+              </marker>
+            </defs>
+
+            <!-- Top Theme Banner -->
+            <rect x="20" y="14" width="1080" height="44" rx="10" fill="var(--content)" stroke="var(--border)" stroke-width="1.5" />
+            <text x="560" y="34" text-anchor="middle" fill="var(--foreground)" font-size="13" font-weight="700">
+              BDC Theme: Preserving Biodiversity &amp; Advancing Land's Environmental Resilience Using Open Data, Satellite Intelligence &amp; AI
+            </text>
+            <text x="560" y="50" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">
+              Study Area: Province of Alberta, Canada · 314 Modeled Wildfires (2020–2026) · 4,366,273 ha · 90 m Equal-Area Grid (ESRI:102001)
+            </text>
+
+            <!-- Column 1: Phase 1 + Phase 2 Data Inputs -->
+            <rect x="20" y="84" width="230" height="145" rx="12" fill="var(--card)" stroke="var(--chart-1)" stroke-width="2" />
+            <rect x="32" y="94" width="96" height="20" rx="5" fill="var(--chart-1)" fill-opacity="0.18" />
+            <text x="80" y="108" text-anchor="middle" fill="var(--chart-1)" font-size="12" font-weight="700">PHASE 1 ✓</text>
+            <text x="32" y="132" fill="var(--foreground)" font-size="14" font-weight="700">Fire Dynamics Inputs</text>
+            <text x="32" y="152" fill="var(--muted-foreground)" font-size="12">• NBAC + AB Wildfire + FIRMS</text>
+            <text x="32" y="170" fill="var(--muted-foreground)" font-size="12">• 12-hour steps (14,245 rows)</text>
+            <text x="32" y="188" fill="var(--muted-foreground)" font-size="12">• Copernicus GLO-90 Terrain</text>
+            <text x="32" y="206" fill="var(--muted-foreground)" font-size="12">• ERA5 Weather, VPD &amp; Drought</text>
+
+            <rect x="20" y="254" width="230" height="156" rx="12" fill="var(--card)" stroke="var(--chart-2)" stroke-width="2" />
+            <rect x="32" y="264" width="96" height="20" rx="5" fill="var(--chart-2)" fill-opacity="0.18" />
+            <text x="80" y="278" text-anchor="middle" fill="var(--chart-2)" font-size="12" font-weight="700">PHASE 2 ✓</text>
+            <text x="32" y="302" fill="var(--foreground)" font-size="14" font-weight="700">Ecology &amp; Biodiversity</text>
+            <text x="32" y="322" fill="var(--muted-foreground)" font-size="12">• NRCan 2020 Land Cover (30→90m)</text>
+            <text x="32" y="340" fill="var(--muted-foreground)" font-size="12">• Landsat dNBR &amp; Multi-Yr NDVI</text>
+            <text x="32" y="358" fill="var(--muted-foreground)" font-size="12">• Internal Refugia &amp; Seed Distance</text>
+            <text x="32" y="376" fill="var(--muted-foreground)" font-size="12">• ECCC Caribou (1.65M ha) + Dist.</text>
+            <text x="32" y="394" fill="var(--muted-foreground)" font-size="12">• CPCAD Parks &amp; SARA CritHab</text>
+
+            <!-- Column 2: Phase 3 Temporal HMM + Pixel Bridge -->
+            <rect x="295" y="96" width="225" height="122" rx="12" fill="var(--card)" stroke="var(--chart-3)" stroke-width="2.2" />
+            <rect x="307" y="106" width="118" height="20" rx="5" fill="var(--chart-3)" fill-opacity="0.22" />
+            <text x="366" y="120" text-anchor="middle" fill="var(--chart-3)" font-size="12" font-weight="700">PHASE 3 · NEXT</text>
+            <text x="307" y="144" fill="var(--foreground)" font-size="14" font-weight="700">Stage A: 12h Gaussian HMM</text>
+            <text x="307" y="164" fill="var(--muted-foreground)" font-size="12">• Train 2020–23 → Test 2024–26</text>
+            <text x="307" y="182" fill="var(--muted-foreground)" font-size="12">• Decodes latent fire regimes</text>
+            <text x="307" y="200" fill="var(--muted-foreground)" font-size="12">• Outputs S(t) &amp; P(Extreme_t)</text>
+
+            <!-- Bridge Highlight -->
+            <rect x="295" y="254" width="225" height="114" rx="12" fill="var(--content)" stroke="var(--primary)" stroke-width="2.2" stroke-dasharray="6 3" />
+            <text x="407" y="278" text-anchor="middle" fill="var(--primary)" font-size="12" font-weight="700">★ NOVEL METHOD BRIDGE</text>
+            <text x="407" y="298" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">Temporal → Spatial Map</text>
+            <text x="407" y="318" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Paint HMM state S(t) onto each</text>
+            <text x="407" y="335" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">90 m pixel via arrival step (t)</text>
+            <text x="407" y="354" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="600">→ Every pixel has a burn regime!</text>
+
+            <!-- Column 3: Phase 4 Hypotheses H1 & H2 -->
+            <rect x="570" y="90" width="245" height="142" rx="12" fill="var(--card)" stroke="var(--chart-1)" stroke-width="2" />
+            <rect x="582" y="100" width="146" height="20" rx="5" fill="var(--chart-1)" fill-opacity="0.18" />
+            <text x="655" y="114" text-anchor="middle" fill="var(--chart-1)" font-size="12" font-weight="700">H1 · LAND RESILIENCE</text>
+            <text x="582" y="138" fill="var(--foreground)" font-size="14" font-weight="700">Stage B: Resilience ML</text>
+            <text x="582" y="158" fill="var(--muted-foreground)" font-size="12">• GroupKFold XGBoost + SHAP</text>
+            <text x="582" y="176" fill="var(--muted-foreground)" font-size="12">• Ablation: Controls vs +HMM</text>
+            <text x="582" y="194" fill="var(--muted-foreground)" font-size="12">• Predicts dNBR &amp; 2-yr NDVI</text>
+            <text x="582" y="212" fill="var(--muted-foreground)" font-size="12">• Flags 2025–26 failure risk</text>
+
+            <rect x="570" y="256" width="245" height="146" rx="12" fill="var(--card)" stroke="var(--chart-2)" stroke-width="2" />
+            <rect x="582" y="266" width="146" height="20" rx="5" fill="var(--chart-2)" fill-opacity="0.18" />
+            <text x="655" y="280" text-anchor="middle" fill="var(--chart-2)" font-size="12" font-weight="700">H2 · BIODIVERSITY</text>
+            <text x="582" y="304" fill="var(--foreground)" font-size="14" font-weight="700">Habitat &amp; Refugia Audit</text>
+            <text x="582" y="324" fill="var(--muted-foreground)" font-size="12">• Extreme state vs Refugia loss</text>
+            <text x="582" y="342" fill="var(--muted-foreground)" font-size="12">• 12 Caribou herds vs 35% SARA</text>
+            <text x="582" y="360" fill="var(--muted-foreground)" font-size="12">• Compound Fire + Industrial hit</text>
+            <text x="582" y="378" fill="var(--muted-foreground)" font-size="12">• Protected Areas &amp; SARA species</text>
+
+            <!-- Column 4: Phase 4-6 Actionable Outputs -->
+            <rect x="860" y="114" width="240" height="254" rx="12" fill="var(--card)" stroke="var(--chart-4)" stroke-width="2.2" />
+            <rect x="874" y="126" width="146" height="20" rx="5" fill="var(--chart-4)" fill-opacity="0.18" />
+            <text x="947" y="140" text-anchor="middle" fill="var(--chart-4)" font-size="12" font-weight="700">PHASE 4–6 · IMPACT</text>
+            <text x="874" y="166" fill="var(--foreground)" font-size="14" font-weight="700">Conservation Decision</text>
+            <text x="874" y="184" fill="var(--foreground)" font-size="14" font-weight="700">&amp; BDC Deliverables</text>
+
+            <rect x="874" y="198" width="212" height="48" rx="8" fill="var(--content)" stroke="var(--border)" />
+            <text x="884" y="216" fill="var(--foreground)" font-size="12" font-weight="700">1. Restoration Triage (BRPI)</text>
+            <text x="884" y="234" fill="var(--muted-foreground)" font-size="12">Eco Value × Fail Risk × Isolation</text>
+
+            <rect x="874" y="254" width="212" height="48" rx="8" fill="var(--content)" stroke="var(--border)" />
+            <text x="884" y="272" fill="var(--foreground)" font-size="12" font-weight="700">2. FireCast-Eco Web App</text>
+            <text x="884" y="290" fill="var(--muted-foreground)" font-size="12">2020–26 Maps + QR Poster Demo</text>
+
+            <rect x="874" y="310" width="212" height="46" rx="8" fill="var(--content)" stroke="var(--border)" />
+            <text x="884" y="328" fill="var(--foreground)" font-size="12" font-weight="700">3. Manuscript, Poster &amp; 3MT</text>
+            <text x="884" y="346" fill="var(--muted-foreground)" font-size="12">Policy brief for AB conservation</text>
+
+            <!-- ARROWS -->
+            <path d="M 250 156 L 293 156" stroke="var(--chart-1)" stroke-width="2.4" fill="none" marker-end="url(#arr-p)" />
+            <path d="M 407 218 L 407 252" stroke="var(--muted-foreground)" stroke-width="2.2" fill="none" marker-end="url(#arr)" />
+            <path d="M 250 315 L 293 315" stroke="var(--chart-2)" stroke-width="2.4" fill="none" marker-end="url(#arr-g)" />
+            <path d="M 250 386 L 568 386" stroke="var(--chart-2)" stroke-width="2" stroke-dasharray="5 3" fill="none" marker-end="url(#arr-g)" />
+            <text x="410" y="404" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">2020 vs 2026 Caribou Disturbance Audit</text>
+            <path d="M 520 290 C 545 290, 545 162, 568 162" stroke="var(--chart-1)" stroke-width="2.4" fill="none" marker-end="url(#arr-p)" />
+            <path d="M 520 326 L 568 326" stroke="var(--chart-2)" stroke-width="2.4" fill="none" marker-end="url(#arr-g)" />
+            <path d="M 815 162 C 838 162, 838 220, 858 220" stroke="var(--muted-foreground)" stroke-width="2.2" fill="none" marker-end="url(#arr)" />
+            <path d="M 815 326 C 838 326, 838 265, 858 265" stroke="var(--muted-foreground)" stroke-width="2.2" fill="none" marker-end="url(#arr)" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Two Research Hypotheses + Real Numbers -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2.5">
+          <span class="inline-block px-2 py-0.5 rounded text-xs font-bold" style="background: color-mix(in srgb, var(--chart-1) 20%, transparent); color: var(--chart-1);">HYPOTHESIS 1 · LAND RESILIENCE</span>
+          <h3 class="text-sm sm:text-base font-bold">Do Extreme HMM Fire Regimes Trigger Ecological Tipping Points?</h3>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">
+            Pixels that burned during an HMM <strong>"Extreme Growth"</strong> state suffer significantly higher <strong>burn severity (dNBR)</strong> and slower <strong>2–6 yr NDVI vegetation recovery</strong>—even after controlling for forest type, slope, and fire size.
+          </p>
+          <div class="grid grid-cols-2 gap-2 pt-1 text-xs">
+            <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+              <div class="text-[var(--muted-foreground)]">Recovery Cohort (2020–24)</div>
+              <div class="font-bold text-sm">234 fires · 3.74M ha</div>
+              <div class="text-[var(--muted-foreground)]">Avg Yr+2 recovery: <strong>19.9%</strong></div>
+            </div>
+            <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+              <div class="text-[var(--muted-foreground)]">High / Mod-High Burn</div>
+              <div class="font-bold text-sm">35.8% of area</div>
+              <div class="text-[var(--muted-foreground)]">20.3% boreal peatland burned</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2.5">
+          <span class="inline-block px-2 py-0.5 rounded text-xs font-bold" style="background: color-mix(in srgb, var(--chart-2) 20%, transparent); color: var(--chart-2);">HYPOTHESIS 2 · BIODIVERSITY</span>
+          <h3 class="text-sm sm:text-base font-bold">Do Megafire Regimes Erase Refugia &amp; Push Caribou Past SARA Limits?</h3>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">
+            Extreme Growth states wipe out internal <strong>unburned fire refugia</strong> and compound industrial disturbance inside Alberta's <strong>12 Boreal Caribou herds</strong>, pushing them far past Canada's <strong>35% SARA threshold</strong>.
+          </p>
+          <div class="grid grid-cols-2 gap-2 pt-1 text-xs">
+            <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+              <div class="text-[var(--muted-foreground)]">Caribou Range Burned</div>
+              <div class="font-bold text-sm">1.65M ha (129 fires)</div>
+              <div class="text-[var(--muted-foreground)]">Caribou Mts: <strong>56.2% → 71.5%</strong></div>
+            </div>
+            <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+              <div class="text-[var(--muted-foreground)]">Surviving Fire Refugia</div>
+              <div class="font-bold text-sm">Only 9.74%</div>
+              <div class="text-[var(--muted-foreground)]">SARA CritHab: <strong>1.96M ha</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2020-2026 Timeline Split -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4">
+        <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)] mb-2">Leakage-Free 2020–2026 Experimental Split</div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+          <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+            <div class="font-bold mb-1" style="color: var(--chart-1);">2020–2023 (154 fires · 2.95M ha)</div>
+            <div class="text-[var(--muted-foreground)]"><strong>Train</strong> 12h HMM + measure 3–6 yr Landsat NDVI recovery trajectories.</div>
+          </div>
+          <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+            <div class="font-bold mb-1" style="color: var(--chart-2);">2024 (80 fires · 787k ha)</div>
+            <div class="text-[var(--muted-foreground)]"><strong>Out-of-time Test</strong> for HMM causal forecasting + 2-yr NDVI recovery validation.</div>
+          </div>
+          <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+            <div class="font-bold mb-1" style="color: var(--chart-3);">2025–2026 (80 fires · 629k ha)</div>
+            <div class="text-[var(--muted-foreground)]"><strong>Out-of-time Test</strong> for HMM + burn severity + <strong>forward risk forecast</strong> for fresh scars.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 2: DATASET INTEGRATION + FIGURE 2 CUBE + INSPECTOR    -->
+    <!-- ========================================================= -->
+    <section id="panel-data" class="hidden space-y-4">
+
+      <!-- FIGURE 2 SVG -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold">Figure 2 · Multi-Source 90 m Alberta GIS Data Cube Integration</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Six open layers aligned onto one common <code>ESRI:102001</code> 90 m grid (0.81 ha/cell), feeding two fused datasets.</p>
+          </div>
+          <button onclick="downloadSVG('svg-fig2', 'Figure2_Dataset_Integration_Cube.svg')" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs font-semibold cursor-pointer hover:border-[var(--primary)]">
+            ↓ Export SVG
+          </button>
+        </div>
+
+        <div class="w-full overflow-x-auto rounded-xl border border-[var(--border)] bg-[var(--background)] p-3">
+          <svg id="svg-fig2" viewBox="0 0 1120 490" class="w-full min-w-[820px] h-auto" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arr2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--muted-foreground)" />
+              </marker>
+            </defs>
+
+            <text x="200" y="26" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">Aligned 90 m Pixel Stack (Per Fire)</text>
+            <text x="200" y="44" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Common Projection: ESRI:102001 · 1 cell = 0.81 ha</text>
+
+            <polygon points="200,375 340,415 200,455 60,415" fill="var(--chart-3)" fill-opacity="0.22" stroke="var(--chart-3)" stroke-width="2" />
+            <text x="200" y="420" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">6. Copernicus DEM (Slope · Aspect · TPI)</text>
+
+            <polygon points="200,315 340,355 200,395 60,355" fill="var(--chart-2)" fill-opacity="0.22" stroke="var(--chart-2)" stroke-width="2" />
+            <text x="200" y="360" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">5. NRCan 2020 Land Cover (Conifer · Peatland)</text>
+
+            <polygon points="200,255 340,295 200,335 60,295" fill="var(--chart-1)" fill-opacity="0.24" stroke="var(--chart-1)" stroke-width="2" />
+            <text x="200" y="300" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">4. 12h Fire Arrival Grid (label_new_cells)</text>
+
+            <polygon points="200,195 340,235 200,275 60,235" fill="var(--chart-5)" fill-opacity="0.22" stroke="var(--chart-5)" stroke-width="2" />
+            <text x="200" y="240" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">3. ERA5 12h Weather (VPD · Wind · Rain)</text>
+
+            <polygon points="200,135 340,175 200,215 60,175" fill="var(--chart-4)" fill-opacity="0.24" stroke="var(--chart-4)" stroke-width="2" />
+            <text x="200" y="180" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">2. Landsat 8/9 (dNBR · NDVI 1–6yr · Refugia)</text>
+
+            <polygon points="200,75 340,115 200,155 60,115" fill="var(--chart-6)" fill-opacity="0.24" stroke="var(--chart-6)" stroke-width="2" />
+            <text x="200" y="120" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">1. Biodiversity (Caribou · SARA · CPCAD)</text>
+
+            <line x1="318" y1="96" x2="318" y2="434" stroke="var(--primary)" stroke-width="2.5" stroke-dasharray="5 3" />
+            <circle cx="318" cy="115" r="4.5" fill="var(--primary)" />
+            <circle cx="318" cy="175" r="4.5" fill="var(--primary)" />
+            <circle cx="318" cy="235" r="4.5" fill="var(--primary)" />
+            <circle cx="318" cy="295" r="4.5" fill="var(--primary)" />
+            <circle cx="318" cy="355" r="4.5" fill="var(--primary)" />
+            <circle cx="318" cy="415" r="4.5" fill="var(--primary)" />
+            <rect x="70" y="460" width="260" height="22" rx="6" fill="var(--content)" stroke="var(--primary)" />
+            <text x="200" y="475" text-anchor="middle" fill="var(--primary)" font-size="12" font-weight="700">Vertical Pin = 1 Aligned 90 m Pixel (r, c)</text>
+
+            <text x="530" y="26" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">Source &amp; Scientific Role</text>
+            <g font-size="12">
+              <rect x="395" y="92" width="275" height="46" rx="8" fill="var(--content)" stroke="var(--chart-6)" />
+              <text x="407" y="111" fill="var(--foreground)" font-weight="700">ECCC + AB Open GIS (931 MB)</text>
+              <text x="407" y="129" fill="var(--muted-foreground)">Role: Conservation Value &amp; Caribou Audit</text>
+              <line x1="340" y1="115" x2="393" y2="115" stroke="var(--muted-foreground)" stroke-width="1.8" marker-end="url(#arr2)" />
+
+              <rect x="395" y="152" width="275" height="46" rx="8" fill="var(--content)" stroke="var(--chart-4)" />
+              <text x="407" y="171" fill="var(--foreground)" font-weight="700">Planetary Computer STAC (99.96% valid)</text>
+              <text x="407" y="189" fill="var(--muted-foreground)">Role: Stage B ML Targets (Severity &amp; Recovery)</text>
+              <line x1="340" y1="175" x2="393" y2="175" stroke="var(--muted-foreground)" stroke-width="1.8" marker-end="url(#arr2)" />
+
+              <rect x="395" y="212" width="275" height="46" rx="8" fill="var(--content)" stroke="var(--chart-5)" />
+              <text x="407" y="231" fill="var(--foreground)" font-weight="700">Open-Meteo ERA5 Hourly (0 NaNs)</text>
+              <text x="407" y="249" fill="var(--muted-foreground)">Role: Stage A HMM Atmospheric Drivers</text>
+              <line x1="340" y1="235" x2="393" y2="235" stroke="var(--muted-foreground)" stroke-width="1.8" marker-end="url(#arr2)" />
+
+              <rect x="395" y="272" width="275" height="46" rx="8" fill="var(--content)" stroke="var(--chart-1)" />
+              <text x="407" y="291" fill="var(--foreground)" font-weight="700">NBAC + AB Wildfire + NASA FIRMS</text>
+              <text x="407" y="309" fill="var(--muted-foreground)">Role: Temporal Spine + Pixel Arrival Step (t)</text>
+              <line x1="340" y1="295" x2="393" y2="295" stroke="var(--muted-foreground)" stroke-width="1.8" marker-end="url(#arr2)" />
+
+              <rect x="395" y="332" width="275" height="46" rx="8" fill="var(--content)" stroke="var(--chart-2)" />
+              <text x="407" y="351" fill="var(--foreground)" font-weight="700">NRCan 2020 Land Cover (30 m → 90 m)</text>
+              <text x="407" y="369" fill="var(--muted-foreground)">Role: Stage B Biome/Fuel Control Variable</text>
+              <line x1="340" y1="355" x2="393" y2="355" stroke="var(--muted-foreground)" stroke-width="1.8" marker-end="url(#arr2)" />
+
+              <rect x="395" y="392" width="275" height="46" rx="8" fill="var(--content)" stroke="var(--chart-3)" />
+              <text x="407" y="411" fill="var(--foreground)" font-weight="700">ESA Copernicus GLO-90 (100 Tiles)</text>
+              <text x="407" y="429" fill="var(--muted-foreground)">Role: Stage A Driver + Stage B Terrain Control</text>
+              <line x1="340" y1="415" x2="393" y2="415" stroke="var(--muted-foreground)" stroke-width="1.8" marker-end="url(#arr2)" />
+            </g>
+
+            <text x="920" y="26" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">2 Fused Master Datasets (Ready ✓)</text>
+
+            <rect x="745" y="56" width="350" height="146" rx="12" fill="var(--card)" stroke="var(--chart-2)" stroke-width="2" />
+            <text x="760" y="80" fill="var(--chart-2)" font-size="12" font-weight="700">OUTPUT B · 90 m SPATIAL ECOLOGY CUBE</text>
+            <text x="760" y="100" fill="var(--foreground)" font-size="13" font-weight="700">314 Aligned Fire Grids + Ecology Table</text>
+            <text x="760" y="120" fill="var(--muted-foreground)" font-size="12">Join Key: (fire_id, row, col) · ~5.4M burned pixels</text>
+            <text x="760" y="140" fill="var(--muted-foreground)" font-size="12">Combines: Layers 1 + 2 + 4 + 5 + 6 + Herd Audit</text>
+            <rect x="760" y="152" width="320" height="36" rx="8" fill="var(--content)" stroke="var(--border)" />
+            <text x="772" y="174" fill="var(--foreground)" font-size="12" font-weight="700">Feeds Directly Into → Stage B ML &amp; Stage C BRPI</text>
+
+            <rect x="745" y="218" width="350" height="196" rx="12" fill="var(--card)" stroke="var(--chart-1)" stroke-width="2" />
+            <text x="760" y="242" fill="var(--chart-1)" font-size="12" font-weight="700">OUTPUT A · TEMPORAL SEQUENCE TABLE</text>
+            <text x="760" y="262" fill="var(--foreground)" font-size="13" font-weight="700">alberta_12h_hmm_ready_2020_2026.parquet</text>
+            <text x="760" y="284" fill="var(--muted-foreground)" font-size="12">Join Key: (fire_id, step_12h)</text>
+            <text x="760" y="304" fill="var(--muted-foreground)" font-size="12">Size: 14,245 rows × 79 cols (314 fires, 0 NaNs)</text>
+            <text x="760" y="324" fill="var(--muted-foreground)" font-size="12">Combines: Layers 3 + 4 + 6 (active front)</text>
+            <rect x="760" y="342" width="320" height="56" rx="8" fill="var(--content)" stroke="var(--border)" />
+            <text x="772" y="362" fill="var(--foreground)" font-size="12" font-weight="700">Feeds Directly Into → Stage A (12h HMM)</text>
+            <text x="772" y="382" fill="var(--muted-foreground)" font-size="12">Learns fire-spread regimes &amp; transition probs</text>
+
+            <path d="M 670 115 C 705 115, 705 100, 743 100" stroke="var(--chart-6)" stroke-width="2" fill="none" marker-end="url(#arr2)" />
+            <path d="M 670 175 C 705 175, 705 140, 743 140" stroke="var(--chart-4)" stroke-width="2" fill="none" marker-end="url(#arr2)" />
+            <path d="M 670 355 C 715 355, 710 176, 743 176" stroke="var(--chart-2)" stroke-width="2" stroke-dasharray="4 3" fill="none" marker-end="url(#arr2)" />
+            <path d="M 670 235 C 705 235, 705 268, 743 268" stroke="var(--chart-5)" stroke-width="2" fill="none" marker-end="url(#arr2)" />
+            <path d="M 670 295 L 743 295" stroke="var(--chart-1)" stroke-width="2.2" fill="none" marker-end="url(#arr2)" />
+            <path d="M 670 415 C 710 415, 710 340, 743 340" stroke="var(--chart-3)" stroke-width="2" fill="none" marker-end="url(#arr2)" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Interactive Layer-by-Layer Inspector -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+        <div class="text-sm font-bold">Interactive Layer Inspector — Click Any Layer for Exact Columns &amp; Verified Alberta Stats</div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+          <div id="layer-stack" class="lg:col-span-7 space-y-2"></div>
+          <div id="layer-inspector" class="lg:col-span-5 rounded-xl border-2 border-[var(--primary)] bg-[var(--content)] p-4 space-y-2.5 text-xs sm:text-sm"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 3: MODEL FEED + FIGURE 3 + INTERACTIVE PIXEL BRIDGE   -->
+    <!-- ========================================================= -->
+    <section id="panel-model" class="hidden space-y-4">
+
+      <!-- FIGURE 3 SVG -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold">Figure 3 · Two-Stage AI Model Feed &amp; Temporal-to-Spatial Bridge</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Exact feature flow from 12-hour fire sequences → HMM decoding → 90 m pixel projection → XGBoost/SHAP ablation → BRPI conservation map.</p>
+          </div>
+          <button onclick="downloadSVG('svg-fig3', 'Figure3_Model_Feed_Architecture.svg')" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] text-xs font-semibold cursor-pointer hover:border-[var(--primary)]">
+            ↓ Export SVG
+          </button>
+        </div>
+
+        <div class="w-full overflow-x-auto rounded-xl border border-[var(--border)] bg-[var(--background)] p-3">
+          <svg id="svg-fig3" viewBox="0 0 1120 470" class="w-full min-w-[820px] h-auto" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arr3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--muted-foreground)" />
+              </marker>
+              <marker id="arr3-hi" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--primary)" />
+              </marker>
+            </defs>
+
+            <rect x="18" y="24" width="232" height="190" rx="12" fill="var(--content)" stroke="var(--chart-1)" stroke-width="2" />
+            <text x="30" y="46" fill="var(--chart-1)" font-size="12" font-weight="700">1. STAGE A INPUT MATRIX X(t)</text>
+            <text x="30" y="64" fill="var(--foreground)" font-size="13" font-weight="700">12-Hour Fire Sequences</text>
+            <text x="30" y="84" fill="var(--muted-foreground)" font-size="12">• Growth: log1p(Δarea), Δperim,</text>
+            <text x="30" y="100" fill="var(--muted-foreground)" font-size="12">  centroid shift, front advance</text>
+            <text x="30" y="118" fill="var(--muted-foreground)" font-size="12">• Satellite: MODIS/VIIRS hotspots</text>
+            <text x="30" y="136" fill="var(--muted-foreground)" font-size="12">• Weather: VPD, temp, RH, wind,</text>
+            <text x="30" y="152" fill="var(--muted-foreground)" font-size="12">  rain, soil moisture, 7d precip</text>
+            <text x="30" y="170" fill="var(--muted-foreground)" font-size="12">• Terrain: slope, aspect, TPI</text>
+            <text x="30" y="196" fill="var(--foreground)" font-size="12" font-weight="600">StandardScaler (fit 2020–23 only)</text>
+
+            <rect x="292" y="24" width="246" height="190" rx="12" fill="var(--card)" stroke="var(--chart-3)" stroke-width="2.2" />
+            <text x="306" y="46" fill="var(--chart-3)" font-size="12" font-weight="700">2. STAGE A · TEMPORAL AI</text>
+            <text x="306" y="65" fill="var(--foreground)" font-size="14" font-weight="700">12-Hour Gaussian HMM</text>
+            <text x="306" y="85" fill="var(--muted-foreground)" font-size="12">• Model selection: K ∈ {3,4,5,6} (BIC)</text>
+            <text x="306" y="103" fill="var(--muted-foreground)" font-size="12">• Causal split: 2020–23 → 2024–26</text>
+            <text x="306" y="121" fill="var(--muted-foreground)" font-size="12">• Benchmark: Next-12h Extreme Surge</text>
+            <text x="306" y="139" fill="var(--muted-foreground)" font-size="12">  AUROC / F1 / Brier vs. Baseline</text>
+            <rect x="306" y="152" width="218" height="48" rx="8" fill="var(--content)" stroke="var(--chart-3)" />
+            <text x="316" y="171" fill="var(--foreground)" font-size="12" font-weight="700">Outputs per 12h step (t):</text>
+            <text x="316" y="189" fill="var(--chart-3)" font-size="12" font-weight="700">Viterbi State S(t) + P(Extreme_t)</text>
+
+            <rect x="292" y="256" width="246" height="186" rx="12" fill="var(--content)" stroke="var(--primary)" stroke-width="2.5" stroke-dasharray="6 3" />
+            <text x="415" y="280" text-anchor="middle" fill="var(--primary)" font-size="12" font-weight="700">★ 3. TEMPORAL → SPATIAL BRIDGE</text>
+            <text x="415" y="300" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">90 m Pixel Regime Projection</text>
+            <text x="415" y="322" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Every burned pixel (r, c) knows its</text>
+            <text x="415" y="338" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">arrival step t from label_new_cells:</text>
+            <rect x="308" y="350" width="214" height="36" rx="7" fill="var(--background)" stroke="var(--primary)" />
+            <text x="415" y="372" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">Pixel(r,c) ← [ S(t), P(Ext_t), VPD(t) ]</text>
+            <text x="415" y="408" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Turns a 1D time-series model into</text>
+            <text x="415" y="424" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="600">a 2D spatial ecological predictor!</text>
+
+            <rect x="18" y="256" width="232" height="186" rx="12" fill="var(--content)" stroke="var(--chart-2)" stroke-width="2" />
+            <text x="30" y="278" fill="var(--chart-2)" font-size="12" font-weight="700">PIXEL-LEVEL CONTROLS</text>
+            <text x="30" y="298" fill="var(--foreground)" font-size="13" font-weight="700">Static Landscape Context</text>
+            <text x="30" y="320" fill="var(--muted-foreground)" font-size="12">• NRCan Pre-fire Land Cover</text>
+            <text x="30" y="338" fill="var(--muted-foreground)" font-size="12">  (conifer, peatland, mixedwood)</text>
+            <text x="30" y="356" fill="var(--muted-foreground)" font-size="12">• Pre-fire Greenness (NDVI_pre)</text>
+            <text x="30" y="374" fill="var(--muted-foreground)" font-size="12">• Pixel Slope, Northness, TPI</text>
+            <text x="30" y="392" fill="var(--muted-foreground)" font-size="12">• Natural Region &amp; Fire Size</text>
+            <text x="30" y="420" fill="var(--foreground)" font-size="12" font-weight="600">Ensures fair ablation vs. HMM!</text>
+
+            <rect x="582" y="46" width="252" height="238" rx="12" fill="var(--card)" stroke="var(--chart-2)" stroke-width="2.2" />
+            <text x="596" y="68" fill="var(--chart-2)" font-size="12" font-weight="700">4. STAGE B · SPATIAL RESILIENCE AI</text>
+            <text x="596" y="88" fill="var(--foreground)" font-size="14" font-weight="700">GroupKFold XGBoost + SHAP</text>
+            <text x="596" y="108" fill="var(--muted-foreground)" font-size="12">Split strictly by fire_id (0 spatial leak)</text>
+
+            <rect x="596" y="120" width="224" height="58" rx="8" fill="var(--content)" stroke="var(--border)" />
+            <text x="606" y="138" fill="var(--muted-foreground)" font-size="12" font-weight="700">Ablation Proof (Scientific Test):</text>
+            <text x="606" y="155" fill="var(--foreground)" font-size="12">Model 0: Controls Only</text>
+            <text x="606" y="170" fill="var(--primary)" font-size="12" font-weight="700">Model 1: Controls + HMM Regimes</text>
+
+            <text x="596" y="200" fill="var(--foreground)" font-size="12" font-weight="700">3 Predicted Resilience Targets:</text>
+            <text x="596" y="218" fill="var(--muted-foreground)" font-size="12">① Burn Severity (dNBR / High-Sev)</text>
+            <text x="596" y="236" fill="var(--muted-foreground)" font-size="12">② 2-Yr NDVI Recovery &amp; Failure Risk</text>
+            <text x="596" y="254" fill="var(--muted-foreground)" font-size="12">③ Unburned Fire Refugium Survival</text>
+            <text x="596" y="274" fill="var(--chart-2)" font-size="12" font-weight="600">+ SHAP shows HMM impact rank</text>
+
+            <rect x="582" y="314" width="252" height="128" rx="12" fill="var(--content)" stroke="var(--chart-6)" stroke-width="2" />
+            <text x="596" y="336" fill="var(--chart-6)" font-size="12" font-weight="700">ECOLOGICAL VALUE LAYER</text>
+            <text x="596" y="356" fill="var(--foreground)" font-size="13" font-weight="700">Biodiversity &amp; Seed Isolation</text>
+            <text x="596" y="376" fill="var(--muted-foreground)" font-size="12">• Boreal Caribou Range (0.35 wt)</text>
+            <text x="596" y="394" fill="var(--muted-foreground)" font-size="12">• SARA Critical Habitat (0.30 wt)</text>
+            <text x="596" y="412" fill="var(--muted-foreground)" font-size="12">• CPCAD Parks (0.20) + Peat/Conif (0.15)</text>
+            <text x="596" y="430" fill="var(--muted-foreground)" font-size="12">• Seed-Source Distance (meters)</text>
+
+            <rect x="876" y="106" width="226" height="260" rx="12" fill="var(--card)" stroke="var(--chart-4)" stroke-width="2.4" />
+            <text x="890" y="130" fill="var(--chart-4)" font-size="12" font-weight="700">5. STAGE C · ACTION OUTPUT</text>
+            <text x="890" y="152" fill="var(--foreground)" font-size="14" font-weight="700">Biodiversity Restoration</text>
+            <text x="890" y="170" fill="var(--foreground)" font-size="14" font-weight="700">Priority Index (BRPI)</text>
+
+            <rect x="890" y="186" width="198" height="62" rx="8" fill="var(--content)" stroke="var(--chart-4)" />
+            <text x="989" y="206" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">Eco_Value</text>
+            <text x="989" y="222" text-anchor="middle" fill="var(--chart-4)" font-size="12" font-weight="700">× P(Recovery Failure)</text>
+            <text x="989" y="238" text-anchor="middle" fill="var(--foreground)" font-size="12" font-weight="700">× Seed_Isolation</text>
+
+            <text x="890" y="272" fill="var(--muted-foreground)" font-size="12">✓ Ranks 2020–24 collapse zones</text>
+            <text x="890" y="292" fill="var(--muted-foreground)" font-size="12">✓ Forecasts 2025–26 scar risk</text>
+            <text x="890" y="312" fill="var(--muted-foreground)" font-size="12">✓ Guides Caribou restoration</text>
+            <text x="890" y="338" fill="var(--primary)" font-size="12" font-weight="700">→ Live in FireCast-Eco Web App</text>
+            <text x="890" y="354" fill="var(--muted-foreground)" font-size="12">  (Netlify + Poster QR Code)</text>
+
+            <path d="M 250 118 L 290 118" stroke="var(--primary)" stroke-width="2.5" fill="none" marker-end="url(#arr3-hi)" />
+            <path d="M 415 214 L 415 254" stroke="var(--primary)" stroke-width="2.5" fill="none" marker-end="url(#arr3-hi)" />
+            <path d="M 250 350 L 290 350" stroke="var(--muted-foreground)" stroke-width="2" stroke-dasharray="4 3" fill="none" marker-end="url(#arr3)" />
+            <path d="M 538 330 C 562 330, 558 175, 580 175" stroke="var(--primary)" stroke-width="2.6" fill="none" marker-end="url(#arr3-hi)" />
+            <path d="M 834 175 C 856 175, 856 212, 874 212" stroke="var(--primary)" stroke-width="2.5" fill="none" marker-end="url(#arr3-hi)" />
+            <path d="M 834 374 C 858 374, 856 246, 874 246" stroke="var(--muted-foreground)" stroke-width="2.2" fill="none" marker-end="url(#arr3)" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Interactive Temporal-to-Spatial Pixel Bridge Demo -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider" style="color: var(--chart-3);">Interactive Simulator · Watch the Pixel Bridge Work</div>
+            <h3 class="text-sm sm:text-base font-bold">Slide Through 12-Hour Steps (t = 1 → 6) to See Temporal HMM States Paint the 90 m Map</h3>
+          </div>
+          <div class="flex items-center gap-3 bg-[var(--content)] border border-[var(--border)] rounded-lg px-3 py-2 text-xs">
+            <label for="step-slider" class="font-semibold whitespace-nowrap">12h Step:</label>
+            <input id="step-slider" type="range" min="1" max="6" value="6" class="w-28 sm:w-36 accent-[var(--primary)]" />
+            <span id="step-label" class="font-mono font-bold w-16 text-right">t = 6 / 6</span>
+          </div>
+        </div>
+
+        <div id="hmm-timeline" class="grid grid-cols-3 sm:grid-cols-6 gap-2 text-xs"></div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)] space-y-2">
+            <div class="text-xs font-bold">① Fire Arrival Step (<code>t</code>)</div>
+            <div id="grid-arrival" class="grid grid-cols-6 gap-1 aspect-square"></div>
+            <div class="text-xs text-[var(--muted-foreground)]">From <code>label_new_cells</code></div>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)] space-y-2">
+            <div class="text-xs font-bold">② Projected HMM Regime</div>
+            <div id="grid-hmm" class="grid grid-cols-6 gap-1 aspect-square"></div>
+            <div class="text-xs text-[var(--muted-foreground)]"><strong>New AI input</strong> for Stage B!</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)] space-y-2">
+            <div class="text-xs font-bold">③ Landsat dNBR &amp; Refugia</div>
+            <div id="grid-dnbr" class="grid grid-cols-6 gap-1 aspect-square"></div>
+            <div class="text-xs text-[var(--muted-foreground)]">Stage B target (severity/rec)</div>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--content)] border border-[var(--border)] space-y-2">
+            <div class="text-xs font-bold">④ Caribou + BRPI Priority</div>
+            <div id="grid-brpi" class="grid grid-cols-6 gap-1 aspect-square"></div>
+            <div class="text-xs text-[var(--muted-foreground)]">Red = urgent restoration zone</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[var(--border)] text-xs">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded" style="background: #22c55e;"></span>Mild / Refugium</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded" style="background: #f59e0b;"></span>Moderate Spread</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded" style="background: #ef4444;"></span>Extreme Growth / High Risk</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded" style="background: #3b82f6;"></span>Rain Collapse / Unburned</span>
+          </div>
+          <div id="pixel-hover-info" class="font-mono text-[var(--muted-foreground)]">Hover any 90 m pixel above to inspect its fused vector</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 4: CURRENT STAGE & NEXT TODOS (LIVE ROADMAP)          -->
+    <!-- ========================================================= -->
+    <section id="panel-roadmap" class="hidden space-y-4">
+
+      <!-- Current Stage Status Banner -->
+      <div class="bg-[var(--card)] border-2 rounded-xl p-4 sm:p-5 space-y-3" style="border-color: var(--primary);">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--primary)]">Where We Are Right Now</div>
+            <h2 class="text-base sm:text-lg font-bold mt-0.5">All Data Engineering &amp; Satellite Fusion Done — Ready to Train AI Models!</h2>
+          </div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold" style="background: color-mix(in srgb, var(--success) 18%, transparent); color: var(--success);">
+            2 of 6 Phases Complete (Hardest Data Work Done!)
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+          <div class="p-3.5 rounded-xl bg-[var(--content)] border" style="border-color: var(--success);">
+            <div class="font-bold text-sm mb-1.5" style="color: var(--success);">✓ Phase 1 Complete — Fire Dynamics &amp; Weather</div>
+            <ul class="list-disc pl-4 space-y-1 text-[var(--muted-foreground)]">
+              <li><strong>314 Alberta fires (2020–2026)</strong>, <strong>14,245 12h steps</strong>, <strong>4.37M ha</strong>, 0 NaNs.</li>
+              <li><strong>100 Copernicus GLO-90 DEM tiles</strong> → 314 cached 90 m terrain grids.</li>
+              <li><strong>314 Open-Meteo ERA5 hourly caches</strong> → 12h temp, VPD, RH, wind, rain, soil moisture + causal 24h/72h/7d drought memory.</li>
+              <li>Output: <code>alberta_12h_hmm_ready_2020_2026.parquet</code> (79 cols) + daily table.</li>
+            </ul>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[var(--content)] border" style="border-color: var(--success);">
+            <div class="font-bold text-sm mb-1.5" style="color: var(--success);">✓ Phase 2 Complete — Satellite Ecology &amp; Biodiversity</div>
+            <ul class="list-disc pl-4 space-y-1 text-[var(--muted-foreground)]">
+              <li><strong>NRCan 2020 Land Cover</strong> (314 grids): 47.3% conifer, 20.3% boreal peatland.</li>
+              <li><strong>Landsat 8/9 C2 L2 (2019–2026)</strong>: 314/314 fires (99.96% valid), <code>dNBR</code>, 1–6 yr <code>NDVI</code> recovery (19.9% Yr+2), internal refugia (9.74%), seed distance.</li>
+              <li><strong>931 MB ECCC + AB GIS</strong>: 1.65M ha Caribou, 1.44M ha Parks, 1.96M ha SARA.</li>
+              <li><strong>Caribou Herd Audit</strong>: all 12 herds audited (Caribou Mts +15.3 pts → 71.5%).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Actionable Next TODOs (Phases 3, 4, 5, 6) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <!-- Phase 3 TODOs (Immediate Next) -->
+        <div class="bg-[var(--card)] border-2 rounded-xl p-4 space-y-3" style="border-color: var(--warning);">
+          <div class="flex items-center justify-between">
+            <span class="px-2 py-0.5 rounded text-xs font-bold" style="background: color-mix(in srgb, var(--warning) 20%, transparent); color: var(--warning);">NEXT UP · PHASE 3</span>
+            <span class="text-xs font-mono text-[var(--muted-foreground)]">AI Part A (HMM)</span>
+          </div>
+          <h3 class="text-sm sm:text-base font-bold">Train 12h Alberta HMM &amp; Run Pixel Bridge</h3>
+          <div class="space-y-2 text-xs">
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Select optimal states (K = 3..6):</strong> Fit Gaussian HMM on 2020–2023 fires (<code>StandardScaler</code> on train only) using BIC/AIC + physical emission check.</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Causal forecast benchmark (2024–2026 test):</strong> Score next-12h Extreme-Growth prediction (AUROC, F1, Brier) vs. persistence &amp; logistic baseline.</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Execute Temporal → Spatial Pixel Bridge:</strong> Project Viterbi state <code>S(t)</code>, <code>P(Extreme_t)</code>, and burn-step VPD onto all 314 fire 90 m grids (<code>hmm_regime_grids/*.npz</code>).</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Export Alberta HMM model artifact:</strong> Save clean <code>alberta_hmm_model.json</code> &amp; regime summaries for Phase 4 &amp; Phase 5 web app.</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Phase 4 TODOs -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2 py-0.5 rounded text-xs font-bold" style="background: color-mix(in srgb, var(--chart-2) 18%, transparent); color: var(--chart-2);">PHASE 4 · TODO</span>
+            <span class="text-xs font-mono text-[var(--muted-foreground)]">AI Part B (Ecology)</span>
+          </div>
+          <h3 class="text-sm sm:text-base font-bold">Resilience ML, Hypothesis Tests &amp; BRPI</h3>
+          <div class="space-y-2 text-xs">
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Build pixel training sample:</strong> Stratified 90 m pixel table across all 314 fires fusing terrain + landcover + HMM state + Landsat dNBR/NDVI + biodiversity.</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>H1 Ablation (GroupKFold by fire_id):</strong> Train XGBoost/LightGBM (Controls Only vs. Controls + HMM) for <code>dNBR</code> &amp; 2-yr NDVI recovery + generate SHAP plots.</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>H2 Refugia &amp; Caribou analysis:</strong> Quantify Caribou/Protected ha burned per HMM state &amp; test Extreme-Growth link to refugia loss.</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Compute BRPI Triage Map:</strong> Rank 2020–24 collapse zones &amp; forecast 2025–26 recovery-failure hotspots for Caribou restoration.</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Phase 5 TODOs -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2 py-0.5 rounded text-xs font-bold" style="background: color-mix(in srgb, var(--chart-1) 18%, transparent); color: var(--chart-1);">PHASE 5 · TODO</span>
+            <span class="text-xs font-mono text-[var(--muted-foreground)]">Web Platform</span>
+          </div>
+          <h3 class="text-sm sm:text-base font-bold">Upgrade <code>firecast-web</code> → FireCast-Eco</h3>
+          <div class="space-y-2 text-xs">
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Update <code>scripts/export_data.py</code>:</strong> Swap 2018–19 ABoVE fires for Alberta 2020–2026 fires, new 12h HMM JSON, and sampled 90 m ecology/regime rasters.</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Add Ecology &amp; Biodiversity UI:</strong> Map layer toggles (Progression | HMM Regime | dNBR | Caribou/Parks | BRPI) + NDVI Recovery Curve + Caribou Herd Scorecard.</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Deploy to Netlify + Poster QR Code:</strong> Static export (<code>out/</code>) so BDC judges can explore live 2023–2026 Alberta fires on their phones.</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Phase 6 TODOs -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2 py-0.5 rounded text-xs font-bold" style="background: color-mix(in srgb, var(--chart-4) 18%, transparent); color: var(--chart-4);">PHASE 6 · TODO</span>
+            <span class="text-xs font-mono text-[var(--muted-foreground)]">BDC Competition</span>
+          </div>
+          <h3 class="text-sm sm:text-base font-bold">Manuscript, Poster &amp; 3-Minute Thesis</h3>
+          <div class="space-y-2 text-xs">
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Publication figures pack:</strong> Export Figures 1–3 from this hub + generate results charts (HMM transition graph, SHAP plot, Caribou 35% bar chart, BRPI map).</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Write STEM Fellowship Journal Manuscript:</strong> Abstract, Intro, Methods (with ABoVE 2019 validation &amp; causal split), Results, Limitations, Policy Recommendations.</span>
+            </label>
+            <label class="flex items-start gap-2.5 p-2 rounded-lg bg-[var(--content)] border border-[var(--border)] cursor-pointer">
+              <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+              <span><strong>Design Research Poster &amp; 3MT Pitch:</strong> Narrative hook (<em>"4.37M ha burned — but not all burned hectares are equal"</em>) + FireCast-Eco QR code.</span>
+            </label>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    // ---------- TAB SWITCHING ----------
+    const tabs = document.querySelectorAll('.tab-btn');
+    const panels = {
+      design: document.getElementById('panel-design'),
+      data: document.getElementById('panel-data'),
+      model: document.getElementById('panel-model'),
+      roadmap: document.getElementById('panel-roadmap'),
+    };
+    tabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        tabs.forEach(b => {
+          const active = b.dataset.tab === target;
+          b.dataset.active = String(active);
+          if (!active) {
+            b.classList.add('bg-[var(--content)]', 'text-[var(--foreground)]');
+          } else {
+            b.classList.remove('bg-[var(--content)]', 'text-[var(--foreground)]');
+          }
+        });
+        Object.entries(panels).forEach(([k, el]) => {
+          el.classList.toggle('hidden', k !== target);
+        });
+      });
+    });
+
+    // ---------- STANDALONE SVG EXPORTER ----------
+    function downloadSVG(svgId, filename) {
+      const orig = document.getElementById(svgId);
+      const clone = orig.cloneNode(true);
+      const styles = getComputedStyle(document.documentElement);
+      const vars = [
+        '--background', '--content', '--card', '--border', '--foreground',
+        '--muted-foreground', '--primary', '--primary-foreground',
+        '--chart-1', '--chart-2', '--chart-3', '--chart-4', '--chart-5', '--chart-6'
+      ];
+      let html = new XMLSerializer().serializeToString(clone);
+      vars.forEach(v => {
+        const val = styles.getPropertyValue(v).trim() || '#888888';
+        html = html.split(`var(${v})`).join(val);
+      });
+      const bg = styles.getPropertyValue('--background').trim() || '#ffffff';
+      html = html.replace(/(<svg[^>]*>)/, `$1<rect width="100%" height="100%" fill="${bg}"/>`);
+      const blob = new Blob([html], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    // ---------- TAB 2: LAYER INSPECTOR ----------
+    const layers = [
+      {
+        id: 'fire', badge: 'LAYER 4 · SPINE', color: 'var(--chart-1)', role: 'Temporal Spine & 90 m Target Grid',
+        title: '12-Hour Alberta Fire Progression (2020–2026)',
+        source: 'NRCan NBAC + Alberta Wildfire + NASA FIRMS (MODIS/VIIRS)',
+        res: '90 m grid × 12-hour UTC steps',
+        stats: '314 fires · 14,245 steps · 4,366,273 ha',
+        feeds: 'Stage A (HMM sequence target/dynamics) + Spatial Bridge (arrival step per pixel)',
+        cols: 'label_new_cells, delta_area_ha, perimeter_m, centroid_shift_m, hotspot_count, is_daytime_ab',
+        status: 'Completed (wildfire-progression + Phase 1)'
+      },
+      {
+        id: 'weather', badge: 'LAYER 3 · ATMOSPHERE', color: 'var(--chart-5)', role: 'Stage A HMM Driver (Dynamic)',
+        title: 'Hourly ERA5 Fire Weather & Causal Drought Memory',
+        source: 'Open-Meteo Historical Archive (ERA5 / ERA5-Land)',
+        res: 'Hourly → aggregated to exact 12h UTC bins',
+        stats: '314 fires cached · 0 NaNs · up to 4.86 kPa VPD',
+        feeds: 'Stage A (12h HMM weather/drought emissions) + Stage B (local burn-step VPD)',
+        cols: 'temperature_2m_max/min/mean, vpd_max, rh_min, wind_gusts, wind_u/v, rain_sum, soil_moisture, precip_prev_7d, vpd_prev_72h',
+        status: 'Completed in Phase 1 (03_fetch_weather_12h.py)'
+      },
+      {
+        id: 'terrain', badge: 'LAYER 6 · TOPOGRAPHY', color: 'var(--chart-3)', role: 'Stage A Driver + Stage B Control',
+        title: 'Copernicus GLO-90 Digital Elevation & Terrain',
+        source: 'ESA/Airbus Copernicus DEM GLO-90 (AWS Open Data)',
+        res: '90 m native → exact ESRI:102001 fire grid',
+        stats: '100 DEM tiles · 314 terrain grids (207 m – 2,205 m)',
+        feeds: 'Stage A (active-front slope/aspect/TPI) + Stage B (pixel topographic control) + Web 3D terrain',
+        cols: 'elevation_m, slope_deg, aspect_sin/cos (northness/eastness), hillshade, tpi_m (ridge vs. valley)',
+        status: 'Completed in Phase 1 (02_fetch_dem_and_terrain.py)'
+      },
+      {
+        id: 'landcover', badge: 'LAYER 5 · PRE-FIRE FUEL', color: 'var(--chart-2)', role: 'Stage B Ecological Control Variable',
+        title: '2020 Land Cover of Canada (NALCMS)',
+        source: 'Natural Resources Canada (NRCan 30 m S3 COG)',
+        res: '30 m native → 90 m modal class per pixel',
+        stats: '47.3% Conifer · 20.3% Wetland/Peatland · 15.3% Mixedwood',
+        feeds: 'Stage B (controls for biome/fuel so we isolate true fire-regime effects!) + Eco Value',
+        cols: 'landcover_class (1..19), lc_frac_conifer, lc_frac_wetland, lc_frac_mixedwood, lc_frac_shrub_grass',
+        status: 'Completed in Phase 2 (06_extract_landcover.py)'
+      },
+      {
+        id: 'landsat', badge: 'LAYER 2 · LAND RESILIENCE', color: 'var(--chart-4)', role: 'Stage B Ecological Targets (Topic 1 Core)',
+        title: 'Landsat 8/9 Burn Severity, Multi-Yr NDVI Recovery & Refugia',
+        source: 'USGS Landsat C2 L2 via Microsoft Planetary Computer STAC',
+        res: '60 m COG overview → 90 m fire grid (summers 2019–2026)',
+        stats: '314/314 fires · 99.96% valid · 35.8% mod-high/high sev · 9.74% refugia · 19.9% Yr+2 recovery',
+        feeds: 'Stage B ML targets (dNBR, NDVI recovery ratio/slope, refugia survival) + Seed Isolation for BRPI',
+        cols: 'dnbr, rdnbr, ndvi_pre, ndvi_post1, ndvi_y2, ndvi_latest, recovery_ratio_y2, ndvi_recovery_slope, is_refugium, dist_to_seed_source_m',
+        status: 'Completed in Phase 2 (07_extract_landsat_severity_recovery.py)'
+      },
+      {
+        id: 'biodiversity', badge: 'LAYER 1 · BIODIVERSITY', color: 'var(--chart-6)', role: 'Stage C Conservation Overlay (Topic 2 Core)',
+        title: 'Boreal Caribou, Industrial Disturbance, Protected Areas & SARA',
+        source: 'ECCC (Caribou Ranges, 2020 500m Disturbance, CPCAD, SARA CritHab) + Alberta Natural Subregions',
+        res: 'Official federal/provincial GIS → 90 m binary/ID masks per fire',
+        stats: '1.65M ha Caribou · 1.44M ha Protected Areas · 1.96M ha SARA CritHab · 12 herds audited',
+        feeds: 'Caribou 35% SARA threshold audit + Stage C Biodiversity Restoration Priority Index (BRPI) + Web overlays',
+        cols: 'caribou_mask, caribou_anthro2020_mask, protected_mask, sara_crithab_mask, nat_region_id, eco_value_score',
+        status: 'Completed in Phase 2 (08_compute_biodiversity_overlays.py)'
+      }
+    ];
+
+    const stackEl = document.getElementById('layer-stack');
+    const inspectorEl = document.getElementById('layer-inspector');
+
+    function renderStack(selectedId) {
+      stackEl.innerHTML = layers.map(l => `
+        <button type="button" data-layer="${l.id}" data-selected="${l.id === selectedId}"
+          class="layer-card w-full text-left p-3 rounded-xl border border-[var(--border)] bg-[var(--content)] hover:border-[var(--primary)] transition cursor-pointer flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+              <span class="px-1.5 py-0.5 rounded font-bold" style="background: color-mix(in srgb, ${l.color} 20%, transparent); color: ${l.color};">${l.badge}</span>
+              <span class="text-[var(--muted-foreground)]">${l.role}</span>
+            </div>
+            <div class="font-bold text-sm mt-1 truncate">${l.title}</div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-0.5">${l.stats}</div>
+          </div>
+          <span class="text-xs font-mono text-[var(--muted-foreground)] shrink-0">→</span>
+        </button>
+      `).join('');
+
+      stackEl.querySelectorAll('.layer-card').forEach(btn => {
+        btn.addEventListener('click', () => renderStack(btn.dataset.layer));
+      });
+
+      const cur = layers.find(l => l.id === selectedId);
+      inspectorEl.innerHTML = `
+        <div class="flex items-center justify-between gap-2">
+          <span class="px-2 py-0.5 rounded text-xs font-bold" style="background: color-mix(in srgb, ${cur.color} 20%, transparent); color: ${cur.color};">${cur.badge}</span>
+          <span class="text-xs font-medium" style="color: var(--success);">✓ Ready on Disk</span>
+        </div>
+        <div class="text-base font-bold">${cur.title}</div>
+        <div class="space-y-1.5 text-xs">
+          <div><span class="font-semibold text-[var(--muted-foreground)]">Source:</span> ${cur.source}</div>
+          <div><span class="font-semibold text-[var(--muted-foreground)]">Resolution:</span> ${cur.res}</div>
+          <div><span class="font-semibold text-[var(--muted-foreground)]">Real Alberta Stats:</span> ${cur.stats}</div>
+          <div><span class="font-semibold text-[var(--muted-foreground)]">Feeds Into:</span> ${cur.feeds}</div>
+          <div class="pt-1">
+            <div class="font-semibold text-[var(--muted-foreground)] mb-1">Key Variables:</div>
+            <div class="p-2 rounded bg-[var(--background)] border border-[var(--border)] font-mono text-xs leading-relaxed">${cur.cols}</div>
+          </div>
+          <div class="text-[var(--muted-foreground)] pt-1">Status: ${cur.status}</div>
+        </div>
+      `;
+    }
+    renderStack('landsat');
+
+    // ---------- TAB 3: INTERACTIVE PIXEL BRIDGE ----------
+    const stepMeta = {
+      1: { name: 'Mild Ignition', state: 'S0', pExt: 0.08, color: '#22c55e', vpd: '1.1 kPa' },
+      2: { name: 'Moderate Spread', state: 'S2', pExt: 0.31, color: '#f59e0b', vpd: '1.9 kPa' },
+      3: { name: 'Extreme Growth', state: 'S4', pExt: 0.94, color: '#ef4444', vpd: '3.6 kPa' },
+      4: { name: 'Extreme Growth', state: 'S4', pExt: 0.91, color: '#ef4444', vpd: '3.4 kPa' },
+      5: { name: 'Moderate Spread', state: 'S2', pExt: 0.38, color: '#f59e0b', vpd: '1.8 kPa' },
+      6: { name: 'Rain Collapse', state: 'S1', pExt: 0.03, color: '#3b82f6', vpd: '0.4 kPa' },
+    };
+    const arrivalGrid = [
+      [0, 0, 5, 5, 6, 0],
+      [0, 2, 3, 4, 5, 6],
+      [0, 1, 2, 3, 4, 5],
+      [0, 1, 2, 3, 4, 0],
+      [0, 0, 2, 3, 4, 0],
+      [0, 0, 0, 6, 6, 0],
+    ];
+    const refugiumSet = new Set(['2,1', '3,1', '5,3']);
+
+    const slider = document.getElementById('step-slider');
+    const stepLabel = document.getElementById('step-label');
+    const timelineEl = document.getElementById('hmm-timeline');
+    const gArr = document.getElementById('grid-arrival');
+    const gHmm = document.getElementById('grid-hmm');
+    const gDnbr = document.getElementById('grid-dnbr');
+    const gBrpi = document.getElementById('grid-brpi');
+    const hoverInfo = document.getElementById('pixel-hover-info');
+
+    function pixelMetrics(r, c, maxT) {
+      const t = arrivalGrid[r][c];
+      const inCaribou = c >= 2;
+      if (t === 0 || t > maxT) return { burned: false, t, inCaribou };
+      const m = stepMeta[t];
+      const isRef = refugiumSet.has(`${r},${c}`);
+      const dnbr = isRef ? 0.06 : (m.state === 'S4' ? 0.68 : m.state === 'S2' ? 0.36 : 0.19);
+      const recY2 = isRef ? 0.95 : (m.state === 'S4' ? 0.12 : m.state === 'S2' ? 0.44 : 0.72);
+      const brpi = +((inCaribou ? 0.85 : 0.25) * (1 - recY2)).toFixed(2);
+      return { burned: true, t, m, isRef, dnbr, recY2, inCaribou, brpi };
+    }
+
+    function renderBridge(maxT) {
+      stepLabel.textContent = `t = ${maxT} / 6`;
+      timelineEl.innerHTML = [1, 2, 3, 4, 5, 6].map(t => {
+        const m = stepMeta[t];
+        const active = t <= maxT;
+        return `
+          <div class="p-2 rounded-lg border text-center transition"
+            style="border-color: ${t === maxT ? m.color : 'var(--border)'}; opacity: ${active ? 1 : 0.35}; background: color-mix(in srgb, ${m.color} 14%, var(--content));">
+            <div class="font-mono font-bold">Step t=${t}</div>
+            <div class="font-semibold truncate" style="color: ${m.color};">${m.name}</div>
+            <div class="text-[var(--muted-foreground)]">P(Ext)=${m.pExt} · ${m.vpd}</div>
+          </div>
+        `;
+      }).join('');
+
+      gArr.innerHTML = ''; gHmm.innerHTML = ''; gDnbr.innerHTML = ''; gBrpi.innerHTML = '';
+      for (let r = 0; r < 6; r++) {
+        for (let c = 0; c < 6; c++) {
+          const px = pixelMetrics(r, c, maxT);
+
+          const c1 = document.createElement('div');
+          c1.className = 'pixel-cell rounded flex items-center justify-center text-xs font-mono font-bold border border-[var(--border)] cursor-pointer';
+          if (px.burned) { c1.textContent = `t${px.t}`; c1.style.background = `color-mix(in srgb, var(--primary) ${18 + px.t * 11}%, var(--background))`; }
+          else { c1.textContent = '·'; c1.style.background = 'var(--background)'; c1.style.color = 'var(--muted-foreground)'; }
+
+          const c2 = document.createElement('div');
+          c2.className = 'pixel-cell rounded flex items-center justify-center text-xs font-mono font-bold border border-[var(--border)] cursor-pointer';
+          if (px.burned) { c2.textContent = px.m.state; c2.style.background = `color-mix(in srgb, ${px.m.color} 32%, var(--background))`; c2.style.borderColor = px.m.color; }
+          else { c2.textContent = '·'; c2.style.background = 'var(--background)'; c2.style.color = 'var(--muted-foreground)'; }
+
+          const c3 = document.createElement('div');
+          c3.className = 'pixel-cell rounded flex items-center justify-center text-xs font-mono font-bold border border-[var(--border)] cursor-pointer';
+          if (px.burned) {
+            const col = px.isRef ? '#22c55e' : px.dnbr >= 0.55 ? '#ef4444' : px.dnbr >= 0.30 ? '#f59e0b' : '#3b82f6';
+            c3.textContent = px.isRef ? 'REF' : px.dnbr.toFixed(1);
+            c3.style.background = `color-mix(in srgb, ${col} 30%, var(--background))`;
+            c3.style.borderColor = col;
+          } else { c3.textContent = '·'; c3.style.background = 'var(--background)'; c3.style.color = 'var(--muted-foreground)'; }
+
+          const c4 = document.createElement('div');
+          c4.className = 'pixel-cell rounded flex items-center justify-center text-xs font-mono font-bold border border-[var(--border)] cursor-pointer';
+          if (px.burned) {
+            const col = px.brpi >= 0.65 ? '#ef4444' : px.brpi >= 0.35 ? '#f59e0b' : '#22c55e';
+            c4.textContent = px.brpi >= 0.65 ? 'HI' : px.inCaribou ? 'C' : 'lo';
+            c4.style.background = `color-mix(in srgb, ${col} 30%, var(--background))`;
+            c4.style.borderColor = col;
+          } else { c4.textContent = px.inCaribou ? '🦌' : '·'; c4.style.background = 'var(--background)'; c4.style.color = 'var(--muted-foreground)'; }
+
+          [c1, c2, c3, c4].forEach(el => {
+            el.addEventListener('mouseenter', () => {
+              hoverInfo.textContent = !px.burned
+                ? `Pixel (${r},${c}): Unburned at t=${maxT} · Caribou Range: ${px.inCaribou ? 'YES' : 'No'}`
+                : `Pixel (${r},${c}) | Burned t=${px.t} (${px.m.name}, P_ext=${px.m.pExt}) → dNBR=${px.dnbr.toFixed(2)}, Yr2 Rec=${Math.round(px.recY2 * 100)}%, Caribou=${px.inCaribou ? 'YES' : 'No'} → BRPI=${px.brpi}`;
+            });
+          });
+
+          gArr.appendChild(c1); gHmm.appendChild(c2); gDnbr.appendChild(c3); gBrpi.appendChild(c4);
+        }
+      }
+    }
+    slider.addEventListener('input', () => renderBridge(Number(slider.value)));
+    renderBridge(6);
+  </script>
+</body>
+</html>

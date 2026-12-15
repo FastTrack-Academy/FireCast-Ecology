@@ -1,0 +1,98 @@
+<svg id="svg-fig2" viewBox="0 0 1120 490" style="width:100%;max-height:3.05in;height:auto;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#ffffff"/>
+            <defs>
+              <marker id="arr2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569" />
+              </marker>
+            </defs>
+
+            <text x="200" y="26" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">Aligned 90 m Pixel Stack (Per Fire)</text>
+            <text x="200" y="44" text-anchor="middle" fill="#475569" font-size="12">Common Projection: ESRI:102001 · 1 cell = 0.81 ha</text>
+
+            <polygon points="200,375 340,415 200,455 60,415" fill="#7c3aed" fill-opacity="0.22" stroke="#7c3aed" stroke-width="2" />
+            <text x="200" y="420" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">6. Copernicus DEM (Slope · Aspect · TPI)</text>
+
+            <polygon points="200,315 340,355 200,395 60,355" fill="#047857" fill-opacity="0.22" stroke="#047857" stroke-width="2" />
+            <text x="200" y="360" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">5. NRCan 2020 Land Cover (Conifer · Peatland)</text>
+
+            <polygon points="200,255 340,295 200,335 60,295" fill="#1d4ed8" fill-opacity="0.24" stroke="#1d4ed8" stroke-width="2" />
+            <text x="200" y="300" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">4. 12h Fire Arrival Grid (label_new_cells)</text>
+
+            <polygon points="200,195 340,235 200,275 60,235" fill="#0369a1" fill-opacity="0.22" stroke="#0369a1" stroke-width="2" />
+            <text x="200" y="240" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">3. ERA5 12h Weather (VPD · Wind · Rain)</text>
+
+            <polygon points="200,135 340,175 200,215 60,175" fill="#c2410c" fill-opacity="0.24" stroke="#c2410c" stroke-width="2" />
+            <text x="200" y="180" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">2. Landsat 8/9 (dNBR · NDVI 1–6yr · Refugia)</text>
+
+            <polygon points="200,75 340,115 200,155 60,115" fill="#be185d" fill-opacity="0.24" stroke="#be185d" stroke-width="2" />
+            <text x="200" y="120" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">1. Biodiversity (Caribou · SARA · CPCAD)</text>
+
+            <line x1="318" y1="96" x2="318" y2="434" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="5 3" />
+            <circle cx="318" cy="115" r="4.5" fill="#1d4ed8" />
+            <circle cx="318" cy="175" r="4.5" fill="#1d4ed8" />
+            <circle cx="318" cy="235" r="4.5" fill="#1d4ed8" />
+            <circle cx="318" cy="295" r="4.5" fill="#1d4ed8" />
+            <circle cx="318" cy="355" r="4.5" fill="#1d4ed8" />
+            <circle cx="318" cy="415" r="4.5" fill="#1d4ed8" />
+            <rect x="70" y="460" width="260" height="22" rx="6" fill="#f1f5f9" stroke="#1d4ed8" />
+            <text x="200" y="475" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">Vertical Pin = 1 Aligned 90 m Pixel (r, c)</text>
+
+            <text x="530" y="26" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">Source &amp; Scientific Role</text>
+            <g font-size="12">
+              <rect x="395" y="92" width="275" height="46" rx="8" fill="#f1f5f9" stroke="#be185d" />
+              <text x="407" y="111" fill="#0f172a" font-weight="700">ECCC + AB Open GIS (931 MB)</text>
+              <text x="407" y="129" fill="#475569">Role: Conservation Value &amp; Caribou Audit</text>
+              <line x1="340" y1="115" x2="393" y2="115" stroke="#475569" stroke-width="1.8" marker-end="url(#arr2)" />
+
+              <rect x="395" y="152" width="275" height="46" rx="8" fill="#f1f5f9" stroke="#c2410c" />
+              <text x="407" y="171" fill="#0f172a" font-weight="700">Planetary Computer STAC (99.96% valid)</text>
+              <text x="407" y="189" fill="#475569">Role: Stage B ML Targets (Severity &amp; Recovery)</text>
+              <line x1="340" y1="175" x2="393" y2="175" stroke="#475569" stroke-width="1.8" marker-end="url(#arr2)" />
+
+              <rect x="395" y="212" width="275" height="46" rx="8" fill="#f1f5f9" stroke="#0369a1" />
+              <text x="407" y="231" fill="#0f172a" font-weight="700">Open-Meteo ERA5 Hourly (0 NaNs)</text>
+              <text x="407" y="249" fill="#475569">Role: Stage A HMM Atmospheric Drivers</text>
+              <line x1="340" y1="235" x2="393" y2="235" stroke="#475569" stroke-width="1.8" marker-end="url(#arr2)" />
+
+              <rect x="395" y="272" width="275" height="46" rx="8" fill="#f1f5f9" stroke="#1d4ed8" />
+              <text x="407" y="291" fill="#0f172a" font-weight="700">NBAC + AB Wildfire + NASA FIRMS</text>
+              <text x="407" y="309" fill="#475569">Role: Temporal Spine + Pixel Arrival Step (t)</text>
+              <line x1="340" y1="295" x2="393" y2="295" stroke="#475569" stroke-width="1.8" marker-end="url(#arr2)" />
+
+              <rect x="395" y="332" width="275" height="46" rx="8" fill="#f1f5f9" stroke="#047857" />
+              <text x="407" y="351" fill="#0f172a" font-weight="700">NRCan 2020 Land Cover (30 m → 90 m)</text>
+              <text x="407" y="369" fill="#475569">Role: Stage B Biome/Fuel Control Variable</text>
+              <line x1="340" y1="355" x2="393" y2="355" stroke="#475569" stroke-width="1.8" marker-end="url(#arr2)" />
+
+              <rect x="395" y="392" width="275" height="46" rx="8" fill="#f1f5f9" stroke="#7c3aed" />
+              <text x="407" y="411" fill="#0f172a" font-weight="700">ESA Copernicus GLO-90 (100 Tiles)</text>
+              <text x="407" y="429" fill="#475569">Role: Stage A Driver + Stage B Terrain Control</text>
+              <line x1="340" y1="415" x2="393" y2="415" stroke="#475569" stroke-width="1.8" marker-end="url(#arr2)" />
+            </g>
+
+            <text x="920" y="26" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">2 Fused Master Datasets (Ready ✓)</text>
+
+            <rect x="745" y="56" width="350" height="146" rx="12" fill="#ffffff" stroke="#047857" stroke-width="2" />
+            <text x="760" y="80" fill="#047857" font-size="12" font-weight="700">OUTPUT B · 90 m SPATIAL ECOLOGY CUBE</text>
+            <text x="760" y="100" fill="#0f172a" font-size="13" font-weight="700">314 Aligned Fire Grids + Ecology Table</text>
+            <text x="760" y="120" fill="#475569" font-size="12">Join Key: (fire_id, row, col) · ~5.4M burned pixels</text>
+            <text x="760" y="140" fill="#475569" font-size="12">Combines: Layers 1 + 2 + 4 + 5 + 6 + Herd Audit</text>
+            <rect x="760" y="152" width="320" height="36" rx="8" fill="#f1f5f9" stroke="#cbd5e1" />
+            <text x="772" y="174" fill="#0f172a" font-size="12" font-weight="700">Feeds Directly Into → Stage B ML &amp; Stage C BRPI</text>
+
+            <rect x="745" y="218" width="350" height="196" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" />
+            <text x="760" y="242" fill="#1d4ed8" font-size="12" font-weight="700">OUTPUT A · TEMPORAL SEQUENCE TABLE</text>
+            <text x="760" y="262" fill="#0f172a" font-size="13" font-weight="700">alberta_12h_hmm_ready_2020_2026.parquet</text>
+            <text x="760" y="284" fill="#475569" font-size="12">Join Key: (fire_id, step_12h)</text>
+            <text x="760" y="304" fill="#475569" font-size="12">Size: 14,245 rows × 79 cols (314 fires, 0 NaNs)</text>
+            <text x="760" y="324" fill="#475569" font-size="12">Combines: Layers 3 + 4 + 6 (active front)</text>
+            <rect x="760" y="342" width="320" height="56" rx="8" fill="#f1f5f9" stroke="#cbd5e1" />
+            <text x="772" y="362" fill="#0f172a" font-size="12" font-weight="700">Feeds Directly Into → Stage A (12h HMM)</text>
+            <text x="772" y="382" fill="#475569" font-size="12">Learns fire-spread regimes &amp; transition probs</text>
+
+            <path d="M 670 115 C 705 115, 705 100, 743 100" stroke="#be185d" stroke-width="2" fill="none" marker-end="url(#arr2)" />
+            <path d="M 670 175 C 705 175, 705 140, 743 140" stroke="#c2410c" stroke-width="2" fill="none" marker-end="url(#arr2)" />
+            <path d="M 670 355 C 715 355, 710 176, 743 176" stroke="#047857" stroke-width="2" stroke-dasharray="4 3" fill="none" marker-end="url(#arr2)" />
+            <path d="M 670 235 C 705 235, 705 268, 743 268" stroke="#0369a1" stroke-width="2" fill="none" marker-end="url(#arr2)" />
+            <path d="M 670 295 L 743 295" stroke="#1d4ed8" stroke-width="2.2" fill="none" marker-end="url(#arr2)" />
+            <path d="M 670 415 C 710 415, 710 340, 743 340" stroke="#7c3aed" stroke-width="2" fill="none" marker-end="url(#arr2)" />
+          </svg>

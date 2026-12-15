@@ -1,0 +1,43 @@
+{
+  "status": "PASSED",
+  "total_fires": 314,
+  "total_columns": 79,
+  "pixel_grids_verified": {
+    "landcover": 314,
+    "landsat": 314,
+    "biodiversity": 314
+  },
+  "total_burned_area_ha": 4366272.6,
+  "landsat_coverage": {
+    "mean_valid_pixel_frac": 0.9996,
+    "fires_with_gt90pct_valid": 314,
+    "area_weighted_dnbr_median": 0.3624,
+    "area_weighted_high_or_modhigh_sev_frac": 0.3584,
+    "area_weighted_refugia_frac": 0.0974,
+    "total_refugia_area_ha": 423809.8
+  },
+  "multi_year_recovery_cohort_2020_2024": {
+    "n_fires": 234,
+    "total_area_ha": 3737110.0,
+    "area_weighted_y2_recovery_ratio": 0.1987,
+    "area_weighted_latest_recovery_ratio": 0.3552,
+    "area_weighted_ndvi_slope_per_yr": 0.0348
+  },
+  "biodiversity_totals_2020_2026": {
+    "caribou_range_burned_ha": 1649902.0,
+    "fires_in_caribou_range": 129,
+    "protected_area_burned_ha": 1440684.6,
+    "fires_in_protected_areas": 91,
+    "sara_critical_habitat_burned_ha": 1959964.3,
+    "fires_in_sara_crithab": 146,
+    "alberta_caribou_herds_audited": 12,
+    "herds_exceeding_35pct_2020": 12,
+    "herds_exceeding_35pct_2026": 12,
+    "herds_burned_gt_10000ha_2020_2026": 11
+  },
+  "outputs": {
+    "fire_ecology_parquet": "data/processed/alberta_fires_ecology_biodiversity_2020_2026.parquet",
+    "fire_ecology_csv": "data/processed/alberta_fires_ecology_biodiversity_2020_2026.csv",
+    "caribou_herd_audit_csv": "data/processed/alberta_caribou_herd_disturbance_2020_2026.csv"
+  }
+}

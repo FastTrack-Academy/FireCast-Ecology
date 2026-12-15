@@ -1,0 +1,95 @@
+{
+  "status": "PASSED",
+  "total_fires": 314,
+  "total_12h_rows": 14245,
+  "total_daily_rows": 7272,
+  "total_columns_12h": 79,
+  "total_burned_area_ha": 4366272.6,
+  "legacy_24_features_complete": true,
+  "enhanced_12h_features_count": 31,
+  "zero_nans_and_infs": true,
+  "strict_12h_cadence_verified": true,
+  "diurnal_check_alberta": {
+    "daytime_mean_growth_ha": 295.67,
+    "nighttime_mean_growth_ha": 317.46,
+    "daytime_mean_vpd_max_kpa": 1.635,
+    "nighttime_mean_vpd_max_kpa": 1.438
+  },
+  "seasons": [
+    {
+      "season": 2020,
+      "fires": 5,
+      "steps_12h": 196,
+      "burned_ha": 4139.91,
+      "mean_vpd_max": 0.94,
+      "mean_temp_max": 14.71,
+      "mean_wind_gust": 40.44,
+      "mean_slope_deg": 9.84
+    },
+    {
+      "season": 2021,
+      "fires": 18,
+      "steps_12h": 304,
+      "burned_ha": 46673.82,
+      "mean_vpd_max": 1.62,
+      "mean_temp_max": 22.25,
+      "mean_wind_gust": 37.03,
+      "mean_slope_deg": 1.77
+    },
+    {
+      "season": 2022,
+      "fires": 46,
+      "steps_12h": 1671,
+      "burned_ha": 137154.06,
+      "mean_vpd_max": 1.32,
+      "mean_temp_max": 18.46,
+      "mean_wind_gust": 33.57,
+      "mean_slope_deg": 3.82
+    },
+    {
+      "season": 2023,
+      "fires": 85,
+      "steps_12h": 5719,
+      "burned_ha": 2761718.49,
+      "mean_vpd_max": 1.49,
+      "mean_temp_max": 20.52,
+      "mean_wind_gust": 33.43,
+      "mean_slope_deg": 1.63
+    },
+    {
+      "season": 2024,
+      "fires": 80,
+      "steps_12h": 3472,
+      "burned_ha": 787423.68,
+      "mean_vpd_max": 1.75,
+      "mean_temp_max": 22.67,
+      "mean_wind_gust": 32.97,
+      "mean_slope_deg": 2.2
+    },
+    {
+      "season": 2025,
+      "fires": 67,
+      "steps_12h": 2788,
+      "burned_ha": 605040.03,
+      "mean_vpd_max": 1.52,
+      "mean_temp_max": 20.02,
+      "mean_wind_gust": 35.72,
+      "mean_slope_deg": 1.87
+    },
+    {
+      "season": 2026,
+      "fires": 13,
+      "steps_12h": 95,
+      "burned_ha": 24122.61,
+      "mean_vpd_max": 1.64,
+      "mean_temp_max": 19.89,
+      "mean_wind_gust": 37.98,
+      "mean_slope_deg": 2.35
+    }
+  ],
+  "outputs": {
+    "12h_parquet": "data/processed/alberta_12h_hmm_ready_2020_2026.parquet",
+    "12h_csv": "data/processed/alberta_12h_hmm_ready_2020_2026.csv",
+    "daily_parquet": "data/processed/alberta_daily_hmm_ready_2020_2026.parquet"
+  }
+}

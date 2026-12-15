@@ -1,0 +1,99 @@
+<svg id="svg-fig3" viewBox="0 0 1120 470" style="width:100%;max-height:3.05in;height:auto;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="#ffffff"/>
+            <defs>
+              <marker id="arr3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569" />
+              </marker>
+              <marker id="arr3-hi" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8" />
+              </marker>
+            </defs>
+
+            <rect x="18" y="24" width="232" height="190" rx="12" fill="#f1f5f9" stroke="#1d4ed8" stroke-width="2" />
+            <text x="30" y="46" fill="#1d4ed8" font-size="12" font-weight="700">1. STAGE A INPUT MATRIX X(t)</text>
+            <text x="30" y="64" fill="#0f172a" font-size="13" font-weight="700">12-Hour Fire Sequences</text>
+            <text x="30" y="84" fill="#475569" font-size="12">• Growth: log1p(Δarea), Δperim,</text>
+            <text x="30" y="100" fill="#475569" font-size="12">  centroid shift, front advance</text>
+            <text x="30" y="118" fill="#475569" font-size="12">• Satellite: MODIS/VIIRS hotspots</text>
+            <text x="30" y="136" fill="#475569" font-size="12">• Weather: VPD, temp, RH, wind,</text>
+            <text x="30" y="152" fill="#475569" font-size="12">  rain, soil moisture, 7d precip</text>
+            <text x="30" y="170" fill="#475569" font-size="12">• Terrain: slope, aspect, TPI</text>
+            <text x="30" y="196" fill="#0f172a" font-size="12" font-weight="600">StandardScaler (fit 2020–23 only)</text>
+
+            <rect x="292" y="24" width="246" height="190" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2.2" />
+            <text x="306" y="46" fill="#7c3aed" font-size="12" font-weight="700">2. STAGE A · TEMPORAL AI</text>
+            <text x="306" y="65" fill="#0f172a" font-size="14" font-weight="700">12-Hour Gaussian HMM</text>
+            <text x="306" y="85" fill="#475569" font-size="12">• Model selection: K ∈ {3,4,5,6} (BIC)</text>
+            <text x="306" y="103" fill="#475569" font-size="12">• Causal split: 2020–23 → 2024–26</text>
+            <text x="306" y="121" fill="#475569" font-size="12">• Benchmark: Next-12h Extreme Surge</text>
+            <text x="306" y="139" fill="#475569" font-size="12">  AUROC / F1 / Brier vs. Baseline</text>
+            <rect x="306" y="152" width="218" height="48" rx="8" fill="#f1f5f9" stroke="#7c3aed" />
+            <text x="316" y="171" fill="#0f172a" font-size="12" font-weight="700">Outputs per 12h step (t):</text>
+            <text x="316" y="189" fill="#7c3aed" font-size="12" font-weight="700">Viterbi State S(t) + P(Extreme_t)</text>
+
+            <rect x="292" y="256" width="246" height="186" rx="12" fill="#f1f5f9" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="6 3" />
+            <text x="415" y="280" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">★ 3. TEMPORAL → SPATIAL BRIDGE</text>
+            <text x="415" y="300" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">90 m Pixel Regime Projection</text>
+            <text x="415" y="322" text-anchor="middle" fill="#475569" font-size="12">Every burned pixel (r, c) knows its</text>
+            <text x="415" y="338" text-anchor="middle" fill="#475569" font-size="12">arrival step t from label_new_cells:</text>
+            <rect x="308" y="350" width="214" height="36" rx="7" fill="#f8fafc" stroke="#1d4ed8" />
+            <text x="415" y="372" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Pixel(r,c) ← [ S(t), P(Ext_t), VPD(t) ]</text>
+            <text x="415" y="408" text-anchor="middle" fill="#475569" font-size="12">Turns a 1D time-series model into</text>
+            <text x="415" y="424" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">a 2D spatial ecological predictor!</text>
+
+            <rect x="18" y="256" width="232" height="186" rx="12" fill="#f1f5f9" stroke="#047857" stroke-width="2" />
+            <text x="30" y="278" fill="#047857" font-size="12" font-weight="700">PIXEL-LEVEL CONTROLS</text>
+            <text x="30" y="298" fill="#0f172a" font-size="13" font-weight="700">Static Landscape Context</text>
+            <text x="30" y="320" fill="#475569" font-size="12">• NRCan Pre-fire Land Cover</text>
+            <text x="30" y="338" fill="#475569" font-size="12">  (conifer, peatland, mixedwood)</text>
+            <text x="30" y="356" fill="#475569" font-size="12">• Pre-fire Greenness (NDVI_pre)</text>
+            <text x="30" y="374" fill="#475569" font-size="12">• Pixel Slope, Northness, TPI</text>
+            <text x="30" y="392" fill="#475569" font-size="12">• Natural Region &amp; Fire Size</text>
+            <text x="30" y="420" fill="#0f172a" font-size="12" font-weight="600">Ensures fair ablation vs. HMM!</text>
+
+            <rect x="582" y="46" width="252" height="238" rx="12" fill="#ffffff" stroke="#047857" stroke-width="2.2" />
+            <text x="596" y="68" fill="#047857" font-size="12" font-weight="700">4. STAGE B · SPATIAL RESILIENCE AI</text>
+            <text x="596" y="88" fill="#0f172a" font-size="14" font-weight="700">GroupKFold XGBoost + SHAP</text>
+            <text x="596" y="108" fill="#475569" font-size="12">Split strictly by fire_id (0 spatial leak)</text>
+
+            <rect x="596" y="120" width="224" height="58" rx="8" fill="#f1f5f9" stroke="#cbd5e1" />
+            <text x="606" y="138" fill="#475569" font-size="12" font-weight="700">Ablation Proof (Scientific Test):</text>
+            <text x="606" y="155" fill="#0f172a" font-size="12">Model 0: Controls Only</text>
+            <text x="606" y="170" fill="#1d4ed8" font-size="12" font-weight="700">Model 1: Controls + HMM Regimes</text>
+
+            <text x="596" y="200" fill="#0f172a" font-size="12" font-weight="700">3 Predicted Resilience Targets:</text>
+            <text x="596" y="218" fill="#475569" font-size="12">① Burn Severity (dNBR / High-Sev)</text>
+            <text x="596" y="236" fill="#475569" font-size="12">② 2-Yr NDVI Recovery &amp; Failure Risk</text>
+            <text x="596" y="254" fill="#475569" font-size="12">③ Unburned Fire Refugium Survival</text>
+            <text x="596" y="274" fill="#047857" font-size="12" font-weight="600">+ SHAP shows HMM impact rank</text>
+
+            <rect x="582" y="314" width="252" height="128" rx="12" fill="#f1f5f9" stroke="#be185d" stroke-width="2" />
+            <text x="596" y="336" fill="#be185d" font-size="12" font-weight="700">ECOLOGICAL VALUE LAYER</text>
+            <text x="596" y="356" fill="#0f172a" font-size="13" font-weight="700">Biodiversity &amp; Seed Isolation</text>
+            <text x="596" y="376" fill="#475569" font-size="12">• Boreal Caribou Range (0.35 wt)</text>
+            <text x="596" y="394" fill="#475569" font-size="12">• SARA Critical Habitat (0.30 wt)</text>
+            <text x="596" y="412" fill="#475569" font-size="12">• CPCAD Parks (0.20) + Peat/Conif (0.15)</text>
+            <text x="596" y="430" fill="#475569" font-size="12">• Seed-Source Distance (meters)</text>
+
+            <rect x="876" y="106" width="226" height="260" rx="12" fill="#ffffff" stroke="#c2410c" stroke-width="2.4" />
+            <text x="890" y="130" fill="#c2410c" font-size="12" font-weight="700">5. STAGE C · ACTION OUTPUT</text>
+            <text x="890" y="152" fill="#0f172a" font-size="14" font-weight="700">Biodiversity Restoration</text>
+            <text x="890" y="170" fill="#0f172a" font-size="14" font-weight="700">Priority Index (BRPI)</text>
+
+            <rect x="890" y="186" width="198" height="62" rx="8" fill="#f1f5f9" stroke="#c2410c" />
+            <text x="989" y="206" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Eco_Value</text>
+            <text x="989" y="222" text-anchor="middle" fill="#c2410c" font-size="12" font-weight="700">× P(Recovery Failure)</text>
+            <text x="989" y="238" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">× Seed_Isolation</text>
+
+            <text x="890" y="272" fill="#475569" font-size="12">✓ Ranks 2020–24 collapse zones</text>
+            <text x="890" y="292" fill="#475569" font-size="12">✓ Forecasts 2025–26 scar risk</text>
+            <text x="890" y="312" fill="#475569" font-size="12">✓ Guides Caribou restoration</text>
+            <text x="890" y="338" fill="#1d4ed8" font-size="12" font-weight="700">→ Live in FireCast-Eco Web App</text>
+            <text x="890" y="354" fill="#475569" font-size="12">  (Netlify + Poster QR Code)</text>
+
+            <path d="M 250 118 L 290 118" stroke="#1d4ed8" stroke-width="2.5" fill="none" marker-end="url(#arr3-hi)" />
+            <path d="M 415 214 L 415 254" stroke="#1d4ed8" stroke-width="2.5" fill="none" marker-end="url(#arr3-hi)" />
+            <path d="M 250 350 L 290 350" stroke="#475569" stroke-width="2" stroke-dasharray="4 3" fill="none" marker-end="url(#arr3)" />
+            <path d="M 538 330 C 562 330, 558 175, 580 175" stroke="#1d4ed8" stroke-width="2.6" fill="none" marker-end="url(#arr3-hi)" />
+            <path d="M 834 175 C 856 175, 856 212, 874 212" stroke="#1d4ed8" stroke-width="2.5" fill="none" marker-end="url(#arr3-hi)" />
+            <path d="M 834 374 C 858 374, 856 246, 874 246" stroke="#475569" stroke-width="2.2" fill="none" marker-end="url(#arr3)" />
+          </svg>

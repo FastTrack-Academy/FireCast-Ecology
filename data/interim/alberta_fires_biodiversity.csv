@@ -1,0 +1,315 @@
+fire_id,season,dominant_natural_region,dominant_natural_subregion,caribou_overlap_ha,caribou_overlap_frac,caribou_herds,caribou_anthro_compound_ha,caribou_anthro_compound_frac,protected_overlap_ha,protected_overlap_frac,protected_area_names,has_ipca,sara_crithab_overlap_ha,sara_crithab_overlap_frac,sara_species_count,sara_species_list
+NBAC-2020-2,2020,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2020-310,2020,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,255.96,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2020-360,2020,Rocky Mountain,Subalpine,0.0,0.0,,0.0,0.0,1701.0,0.8994,Don Getty Wildland Provincial Park; Don Getty Wildland Provincial Park (Expansion); Ghost River Wilderness Area,False,0.0,0.0,0,
+NBAC-2020-376,2020,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2020-408,2020,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2021-1199,2021,Boreal,Central Mixedwood,1111.32,1.0,Richardson,947.7,0.8528,0.0,0.0,,False,1111.32,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-1227,2021,Boreal,Athabasca Plain,294.84,0.0108,Richardson; Saskatchewan Boreal Plain,0.0,0.0,27236.25,0.9944,Marguerite River Wildland Provincial Park,False,294.84,0.0108,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-1252,2021,Boreal,Central Mixedwood,267.3,1.0,East Side Athabasca River,214.65,0.803,0.0,0.0,,False,267.3,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-1296,2021,Boreal,Boreal Subarctic,2548.26,1.0,Caribou Mountains,1286.28,0.5048,0.0,0.0,,False,2548.26,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-1333,2021,Boreal,Lower Boreal Highlands,109.35,0.871,Chinchaga,105.3,0.963,0.0,0.0,,False,109.35,0.871,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-1439,2021,Boreal,Central Mixedwood,418.77,0.7893,West Side Athabasca River,355.59,0.8491,0.0,0.0,,False,418.77,0.7893,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-1558,2021,Boreal,Central Mixedwood,1051.38,0.2917,Richardson,861.84,0.8197,0.0,0.0,,False,1051.38,0.2917,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-1565,2021,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2021-1633,2021,Boreal,Lower Boreal Highlands,4630.77,1.0,West Side Athabasca River,2781.54,0.6007,0.0,0.0,,False,4630.77,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-1738,2021,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2021-1947,2021,Boreal,Athabasca Plain,3264.3,1.0,Richardson,686.88,0.2104,2724.84,0.8347,Marguerite River Wildland Provincial Park,False,3264.3,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-2003,2021,Boreal,Lower Boreal Highlands,457.65,1.0,Red Earth,169.29,0.3699,457.65,1.0,Birch River Wildland Provincial Park,False,457.65,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-2119,2021,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2021-2170,2021,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2021-2176,2021,Boreal,Central Mixedwood,1.62,1.0,West Side Athabasca River,1.62,1.0,0.0,0.0,,False,1.62,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-2181,2021,Foothills,Upper Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2021-2185,2021,Boreal,Central Mixedwood,48.6,1.0,Richardson,27.54,0.5667,0.0,0.0,,False,48.6,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2021-48,2021,Rocky Mountain,Subalpine,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-1061,2022,Rocky Mountain,Subalpine,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-1066,2022,Foothills,Upper Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-1114,2022,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-1117,2022,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-1143,2022,Boreal,Central Mixedwood,4.05,1.0,Caribou Mountains,4.05,1.0,0.0,0.0,,False,4.05,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-1153,2022,Boreal,Northern Mixedwood,56.7,1.0,Yates,0.0,0.0,0.0,0.0,,False,56.7,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-1157,2022,Boreal,Boreal Subarctic,5269.86,1.0,Bistcho,3398.76,0.6449,0.0,0.0,,False,5269.86,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-1163,2022,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-1174,2022,Boreal,Central Mixedwood,16.2,1.0,Red Earth,1.62,0.1,0.0,0.0,,False,16.2,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-1176,2022,Boreal,Central Mixedwood,28.35,1.0,Red Earth,19.44,0.6857,28.35,1.0,Birch River Wildland Provincial Park,False,28.35,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-1177,2022,Boreal,Lower Boreal Highlands,400.14,0.3815,West Side Athabasca River,232.47,0.581,0.0,0.0,,False,400.14,0.3815,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-1183,2022,Boreal,Boreal Subarctic,2164.32,1.0,Caribou Mountains,1321.11,0.6104,0.0,0.0,,False,2164.32,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-1196,2022,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-1197,2022,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,403.38,1.0,Gipsy-Gordon Wildland Provincial Park; Whitemud Falls Ecological Reserve; Whitemud Falls Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-1201,2022,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,533.79,0.352,Gipsy-Gordon Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-1206,2022,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-1207,2022,Boreal,Athabasca Plain,159.57,1.0,Richardson,0.0,0.0,159.57,1.0,Marguerite River Wildland Provincial Park,False,159.57,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-1210,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,14.58,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-1216,2022,Boreal,Athabasca Plain,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-1304,2022,Rocky Mountain,Subalpine,0.0,0.0,,0.0,0.0,285.93,1.0,Banff National Park Of Canada,False,0.0,0.0,0,
+NBAC-2022-1475,2022,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-1476,2022,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2022-421,2022,Boreal,Northern Mixedwood,71.28,1.0,Bistcho,15.39,0.2159,0.0,0.0,,False,71.28,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-433,2022,Boreal,Northern Mixedwood,6258.06,1.0,Bistcho,384.75,0.0615,0.0,0.0,,False,6258.06,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-434,2022,Boreal,Northern Mixedwood,3120.12,1.0,Bistcho,2777.49,0.8902,0.0,0.0,,False,3120.12,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-436,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,3573.72,1.0,1,Little Brown Myotis
+NBAC-2022-437,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,2193.48,1.0,1,Little Brown Myotis
+NBAC-2022-438,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,30922.56,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-439,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,45014.94,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-440,2022,Boreal,Central Mixedwood,3356.64,0.843,East Side Athabasca River; Saskatchewan Boreal Plain,280.26,0.0835,3688.74,0.9264,Gipsy-Gordon Wildland Provincial Park,False,3357.45,0.8432,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-441,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,1479.87,0.8189,1,Little Brown Myotis
+NBAC-2022-442,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,4211.19,0.999,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-443,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,912.87,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-444,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,499.77,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-478,2022,Rocky Mountain,Subalpine,0.0,0.0,,0.0,0.0,3544.56,0.8432,Banff National Park Of Canada; Don Getty Wildland Provincial Park (Expansion),False,0.0,0.0,0,
+NBAC-2022-483,2022,Rocky Mountain,Montane,0.0,0.0,,0.0,0.0,6073.38,1.0,Jasper National Park Of Canada,False,242.19,0.0399,2,Bank Swallow; Little Brown Myotis
+NBAC-2022-484,2022,Boreal,Lower Boreal Highlands,1442.61,0.4504,Red Earth,0.0,0.0,3197.07,0.9982,Birch River Wildland Provincial Park; Wood Buffalo National Park Of Canada,False,1442.61,0.4504,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-486,2022,Boreal,Northern Mixedwood,0.0,0.0,,0.0,0.0,326.43,1.0,Wood Buffalo National Park Of Canada,False,0.0,0.0,0,
+NBAC-2022-862,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,924.21,0.9719,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-863,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,357.21,1.0,1,Little Brown Myotis
+NBAC-2022-864,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,153.9,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-867,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,32.4,1.0,Kazan Wildland Provincial Park,False,32.4,1.0,1,Little Brown Myotis
+NBAC-2022-868,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,191.97,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-870,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,1014.12,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2022-884,2022,Boreal,Central Mixedwood,383.13,0.9834,East Side Athabasca River,293.22,0.7653,0.0,0.0,,False,383.13,0.9834,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2022-885,2022,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,366.93,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2023-1651,2023,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1657,2023,Foothills,Upper Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1661,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1669,2023,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1682,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1686,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1697,2023,Boreal,Central Mixedwood,116.64,0.973,Cold Lake,114.21,0.9792,0.0,0.0,,False,116.64,0.973,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-1711,2023,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1720,2023,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1721,2023,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1730,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1754,2023,Foothills,Upper Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-1772,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-2123,2023,Boreal,Northern Mixedwood,0.0,0.0,,0.0,0.0,6496.2,1.0,Wood Buffalo National Park Of Canada,False,0.0,0.0,0,
+NBAC-2023-2124,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,5060.88,1.0,Wood Buffalo National Park Of Canada,False,0.0,0.0,0,
+NBAC-2023-2125,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,337.77,1.0,Wood Buffalo National Park Of Canada,False,0.0,0.0,0,
+NBAC-2023-2126,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,1411.02,1.0,Wood Buffalo National Park Of Canada,False,0.0,0.0,0,
+NBAC-2023-2128,2023,Boreal,Peace-Athabasca Delta,0.0,0.0,,0.0,0.0,78.57,1.0,Wood Buffalo National Park Of Canada,False,0.0,0.0,0,
+NBAC-2023-2139,2023,Parkland,Foothills Parkland,0.0,0.0,,0.0,0.0,140.94,1.0,Waterton Lakes National Park Of Canada,False,0.0,0.0,0,
+NBAC-2023-2250,2023,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-2263,2023,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-2264,2023,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-2265,2023,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-310,2023,Boreal,Northern Mixedwood,89889.75,0.8877,Bistcho,29923.02,0.3329,0.0,0.0,,False,89863.02,0.8874,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-317,2023,Boreal,Northern Mixedwood,0.0,0.0,,0.0,0.0,290686.32,0.9179,Wood Buffalo National Park Of Canada,False,226155.24,0.7142,1,Little Brown Myotis
+NBAC-2023-318,2023,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,65569.5,0.5717,Kazan Wildland Provincial Park,False,36713.25,0.3201,1,Little Brown Myotis
+NBAC-2023-322,2023,Boreal,Northern Mixedwood,11299.5,0.9893,Yates,405.81,0.0359,0.0,0.0,,False,11300.31,0.9894,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-352,2023,Boreal,Central Mixedwood,4130.19,0.8466,Cold Lake,921.78,0.2232,1943.19,0.3983,Dillon River Wildland Provincial Park,False,4131.0,0.8468,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-354,2023,Boreal,Lower Boreal Highlands,67370.94,0.3092,Chinchaga,55229.85,0.8198,2.43,0.0,Hay-Zama Lakes Wildland Provincial Park,False,67370.94,0.3092,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-361,2023,Boreal,Central Mixedwood,98669.34,0.6074,Caribou Mountains,17554.32,0.1779,162442.26,1.0,Wood Buffalo National Park Of Canada,False,98670.15,0.6074,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-362,2023,Boreal,Northern Mixedwood,171182.97,0.6996,Caribou Mountains,20257.29,0.1183,239393.07,0.9783,Caribou Mountains Wildland Provincial Park; Wood Buffalo National Park Of Canada,False,171179.73,0.6995,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-363,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-364,2023,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-365,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,158.76,0.0012,East Reno; East Reno Expansion,False,0.0,0.0,0,
+NBAC-2023-366,2023,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-367,2023,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,75754.44,0.8365,Fidler-Greywillow Wildland Provincial Park; Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2023-608,2023,Boreal,Athabasca Plain,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-675,2023,Canadian Shield,Kazan Uplands,443.88,0.0199,Richardson,3.24,0.0073,16640.64,0.7448,Marguerite River Wildland Provincial Park,False,443.07,0.0198,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-676,2023,Boreal,Athabasca Plain,1417.5,1.0,Richardson,873.18,0.616,1044.9,0.7371,Kitaskino Nuwenëné Wildland; Richardson Wildland Provincial Park,False,1417.5,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-677,2023,Boreal,Lower Boreal Highlands,13127.67,0.7029,Red Earth,41.31,0.0031,18674.55,0.9999,Birch River Wildland Provincial Park; Wood Buffalo National Park Of Canada,False,13127.67,0.7029,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-678,2023,Boreal,Central Mixedwood,69890.04,1.0,Red Earth,5297.4,0.0758,69889.23,1.0,Birch River Wildland Provincial Park; Kitaskino Nuwenëné Wildland; Wood Buffalo National Park Of Canada,False,69890.04,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-679,2023,Boreal,Lower Boreal Highlands,12097.35,1.0,Red Earth,2518.29,0.2082,336.15,0.0278,Birch River Wildland Provincial Park; Kitaskino Nuwenëné Wildland,False,12097.35,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-680,2023,Boreal,Upper Boreal Highlands,3957.66,1.0,Red Earth,2013.66,0.5088,3909.06,0.9877,Birch River Wildland Provincial Park,False,3957.66,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-681,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,12633.57,0.1646,Wood Buffalo National Park Of Canada,False,0.0,0.0,0,
+NBAC-2023-682,2023,Boreal,Upper Boreal Highlands,15021.45,1.0,Red Earth; West Side Athabasca River,8960.22,0.5965,5825.52,0.3878,Birch Mountains Wildland Provincial Park; Birch River Wildland Provincial Park,False,15021.45,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-683,2023,Boreal,Lower Boreal Highlands,26862.84,1.0,West Side Athabasca River,18547.38,0.6904,0.0,0.0,,False,26862.84,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-684,2023,Boreal,Central Mixedwood,1277.37,0.099,Red Earth,449.55,0.3519,474.66,0.0368,Harper Creek Natural Area,False,1276.56,0.0989,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-685,2023,Boreal,Lower Boreal Highlands,7724.97,1.0,Red Earth; West Side Athabasca River,6046.65,0.7827,0.0,0.0,,False,7724.16,0.9999,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-686,2023,Boreal,Boreal Subarctic,52545.51,1.0,Caribou Mountains,13562.64,0.2581,48460.68,0.9223,Caribou Mountains Wildland Provincial Park; Wood Buffalo National Park Of Canada,False,52545.51,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-687,2023,Boreal,Central Mixedwood,324.0,1.0,Red Earth,217.89,0.6725,0.0,0.0,,False,324.0,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-688,2023,Boreal,Northern Mixedwood,22754.52,0.5033,Caribou Mountains; Yates,1364.04,0.0599,0.0,0.0,,False,22755.33,0.5033,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-689,2023,Boreal,Central Mixedwood,10705.77,0.761,Red Earth,3767.31,0.3519,0.0,0.0,,False,10705.77,0.761,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-690,2023,Boreal,Central Mixedwood,3871.8,1.0,Red Earth,1961.01,0.5065,0.0,0.0,,False,3871.8,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-691,2023,Boreal,Central Mixedwood,1061.91,1.0,Caribou Mountains,878.85,0.8276,0.0,0.0,,False,1061.91,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-692,2023,Boreal,Northern Mixedwood,4804.92,1.0,Bistcho,3479.76,0.7242,0.0,0.0,,False,4804.92,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-693,2023,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-694,2023,Boreal,Northern Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-695,2023,Boreal,Northern Mixedwood,5554.17,1.0,Bistcho,5550.93,0.9994,0.0,0.0,,False,5554.17,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-696,2023,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-697,2023,Boreal,Northern Mixedwood,3251.34,1.0,Bistcho,2095.47,0.6445,0.0,0.0,,False,3251.34,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-698,2023,Boreal,Lower Boreal Highlands,7032.42,1.0,Chinchaga,6233.76,0.8864,51.84,0.0074,Chinchaga Wildland Provincial Park,False,7032.42,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-699,2023,Boreal,Upper Boreal Highlands,15403.77,1.0,Chinchaga,12535.56,0.8138,0.0,0.0,,False,15403.77,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-700,2023,Boreal,Central Mixedwood,3789.18,1.0,East Side Athabasca River,3329.91,0.8788,3789.18,1.0,Dillon River Wildland Provincial Park,False,3789.18,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-701,2023,Boreal,Lower Boreal Highlands,1680.75,1.0,East Side Athabasca River,1349.46,0.8029,0.0,0.0,,False,1680.75,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-703,2023,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-704,2023,Boreal,Central Mixedwood,4897.26,1.0,Slave Lake,4704.48,0.9606,0.0,0.0,,False,4897.26,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-705,2023,Boreal,Central Mixedwood,5968.89,0.1782,Nipisi,5253.66,0.8802,0.0,0.0,,False,5968.89,0.1782,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-706,2023,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,652.86,0.0486,Grizzly Ridge Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2023-707,2023,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-708,2023,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-709,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-710,2023,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-711,2023,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-712,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-713,2023,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-714,2023,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,407.43,0.0532,Young's Point Provincial Park,False,0.0,0.0,0,
+NBAC-2023-715,2023,Boreal,Lower Boreal Highlands,159.57,1.0,Chinchaga,155.52,0.9746,0.0,0.0,,False,159.57,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-716,2023,Foothills,Lower Foothills,3188.97,0.0725,Little Smoky,3092.58,0.9698,0.0,0.0,,False,3188.97,0.0725,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-718,2023,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,1487.16,0.0377,Dunvegan West Wildland Provincial Park,False,250.29,0.0063,1,Bank Swallow
+NBAC-2023-719,2023,Foothills,Upper Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-720,2023,Foothills,Upper Foothills,9177.3,0.9976,Little Smoky,8884.08,0.968,0.0,0.0,,False,9177.3,0.9976,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2023-721,2023,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-722,2023,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-723,2023,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2023-724,2023,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-103,2024,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-104,2024,Rocky Mountain,Subalpine,0.0,0.0,,0.0,0.0,0.0,0.0,,False,3538.08,0.8833,1,Little Brown Myotis
+NBAC-2024-105,2024,Rocky Mountain,Subalpine,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-106,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-107,2024,Boreal,Central Mixedwood,3837.78,0.8611,Cold Lake; East Side Athabasca River,3025.35,0.7883,4456.62,1.0,Dillon River Wildland Provincial Park,False,3837.78,0.8611,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-108,2024,Boreal,Central Mixedwood,4753.08,0.8457,Cold Lake,3997.35,0.841,0.0,0.0,,False,4753.08,0.8457,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-109,2024,Boreal,Central Mixedwood,618.03,0.4841,East Side Athabasca River,577.53,0.9345,0.0,0.0,,False,618.03,0.4841,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-110,2024,Boreal,Central Mixedwood,540.27,0.7729,East Side Athabasca River,455.22,0.8426,119.88,0.1715,Dillon River Wildland Provincial Park,False,540.27,0.7729,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-111,2024,Boreal,Central Mixedwood,273.78,1.0,East Side Athabasca River,260.82,0.9527,0.0,0.0,,False,273.78,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-112,2024,Boreal,Central Mixedwood,9.72,0.0051,East Side Athabasca River,8.91,0.9167,0.0,0.0,,False,9.72,0.0051,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-113,2024,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-114,2024,Boreal,Central Mixedwood,5955.12,0.4376,East Side Athabasca River,4677.75,0.7855,0.0,0.0,,False,5955.93,0.4376,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-115,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-116,2024,Boreal,Lower Boreal Highlands,912.06,1.0,East Side Athabasca River,827.82,0.9076,0.0,0.0,,False,912.06,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-117,2024,Boreal,Lower Boreal Highlands,172.53,0.9816,East Side Athabasca River,172.53,1.0,0.0,0.0,,False,172.53,0.9816,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-118,2024,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-119,2024,Boreal,Central Mixedwood,2250.99,1.0,West Side Athabasca River,1795.77,0.7978,0.0,0.0,,False,2250.99,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-121,2024,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-122,2024,Boreal,Central Mixedwood,10986.03,0.5104,West Side Athabasca River,8591.67,0.7821,0.0,0.0,,False,10986.03,0.5104,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-123,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-124,2024,Boreal,Central Mixedwood,4290.57,1.0,Red Earth,3856.41,0.8988,0.0,0.0,,False,4290.57,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-125,2024,Boreal,Central Mixedwood,1602.18,1.0,Richardson,0.0,0.0,1602.18,1.0,Marguerite River Wildland Provincial Park; Richardson Wildland Provincial Park,False,1602.18,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-126,2024,Boreal,Central Mixedwood,9008.82,0.8757,Red Earth,4591.08,0.5096,0.0,0.0,,False,9008.82,0.8757,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-127,2024,Boreal,Lower Boreal Highlands,1215.0,1.0,Red Earth,321.57,0.2647,1215.0,1.0,Birch River Wildland Provincial Park; Kitaskino Nuwenëné Wildland,False,1215.0,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-128,2024,Boreal,Central Mixedwood,8633.79,1.0,Red Earth,7434.18,0.8611,0.0,0.0,,False,8633.79,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-129,2024,Boreal,Lower Boreal Highlands,4380.48,1.0,Red Earth,2284.2,0.5214,4380.48,1.0,Kitaskino Nuwenëné Wildland,False,4380.48,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-130,2024,Boreal,Upper Boreal Highlands,11272.77,1.0,Chinchaga,10690.38,0.9483,0.0,0.0,,False,11272.77,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-131,2024,Boreal,Lower Boreal Highlands,11882.7,1.0,Red Earth; West Side Athabasca River,7760.61,0.6531,0.0,0.0,,False,11881.89,0.9999,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-132,2024,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-1328,2024,Foothills,Upper Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-133,2024,Boreal,Central Mixedwood,46128.69,0.5432,Richardson,26233.47,0.5687,12443.22,0.1465,Marguerite River Wildland Provincial Park,False,46127.07,0.5432,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-1337,2024,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-1339,2024,Rocky Mountain,Alpine,0.0,0.0,,0.0,0.0,69.66,1.0,Willmore Wilderness Park,False,69.66,1.0,1,Woodland Caribou (Southern Mountain population) (Southern Mountain population)
+NBAC-2024-134,2024,Boreal,Athabasca Plain,4198.23,0.6259,Richardson,875.61,0.2086,2997.81,0.4469,Marguerite River Wildland Provincial Park,False,4198.23,0.6259,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-1345,2024,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-135,2024,Boreal,Central Mixedwood,328.86,1.0,East Side Athabasca River,305.37,0.9286,0.0,0.0,,False,328.86,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-1357,2024,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-136,2024,Boreal,Central Mixedwood,441.45,1.0,East Side Athabasca River,403.38,0.9138,0.0,0.0,,False,441.45,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-137,2024,Boreal,Boreal Subarctic,1518.75,1.0,Caribou Mountains,587.25,0.3867,1518.75,1.0,Caribou Mountains Wildland Provincial Park,False,1518.75,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-138,2024,Boreal,Central Mixedwood,3.24,0.0755,Caribou Mountains,3.24,1.0,0.0,0.0,,False,3.24,0.0755,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-1383,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-1389,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-139,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-1394,2024,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-1395,2024,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-140,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-1405,2024,Boreal,Central Mixedwood,24.3,1.0,West Side Athabasca River,24.3,1.0,0.0,0.0,,False,24.3,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-141,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-1414,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,79.38,1.0,Dillon River Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2024-1417,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-142,2024,Boreal,Lower Boreal Highlands,18229.05,0.6189,Bistcho,15006.87,0.8232,0.0,0.0,,False,18229.05,0.6189,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-143,2024,Boreal,Northern Mixedwood,9117.36,1.0,Bistcho,5049.54,0.5538,0.0,0.0,,False,9117.36,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-1431,2024,Boreal,Central Mixedwood,23.49,1.0,West Side Athabasca River,0.0,0.0,0.0,0.0,,False,23.49,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-144,2024,Boreal,Lower Boreal Highlands,183.06,1.0,Caribou Mountains,148.23,0.8097,0.0,0.0,,False,183.06,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-145,2024,Boreal,Central Mixedwood,1246.59,0.9559,Caribou Mountains,1223.1,0.9812,0.0,0.0,,False,1246.59,0.9559,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-1451,2024,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-146,2024,Rocky Mountain,Subalpine,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-147,2024,Boreal,Northern Mixedwood,58118.31,1.0,Bistcho,37170.09,0.6396,0.0,0.0,,False,58118.31,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-1478,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,23.49,1.0,1,Gypsy Cuckoo Bumble Bee
+NBAC-2024-148,2024,Boreal,Upper Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-1483,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-149,2024,Boreal,Lower Boreal Highlands,28748.52,1.0,Red Earth,18904.59,0.6576,6115.5,0.2127,Birch River Wildland Provincial Park,False,28748.52,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-150,2024,Boreal,Central Mixedwood,17810.28,0.98,East Side Athabasca River,10167.93,0.5709,17.82,0.001,Grand Rapids Wildland Provincial Park,False,17810.28,0.98,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-151,2024,Boreal,Central Mixedwood,1488.78,0.094,Richardson,1381.86,0.9282,0.0,0.0,,False,1490.4,0.0941,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-152,2024,Boreal,Central Mixedwood,1925.37,0.664,East Side Athabasca River,0.0,0.0,2899.8,1.0,Gipsy-Gordon Wildland Provincial Park,False,1924.56,0.6637,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-153,2024,Boreal,Athabasca Plain,0.0,0.0,,0.0,0.0,817.29,0.9749,Fidler-Greywillow Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2024-154,2024,Boreal,Athabasca Plain,0.0,0.0,,0.0,0.0,596.16,0.9826,Fidler-Greywillow Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2024-155,2024,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,8010.09,0.3201,Fidler-Greywillow Wildland Provincial Park; Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2024-156,2024,Boreal,Boreal Subarctic,169338.6,0.956,Caribou Mountains,65281.95,0.3855,69633.27,0.3931,Caribou Mountains Wildland Provincial Park,False,169338.6,0.956,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-157,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-158,2024,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2024-1962,2024,Boreal,Central Mixedwood,1238.49,0.4239,East Side Athabasca River,567.0,0.4578,342.63,0.1173,Dillon River Wildland Provincial Park; Gipsy-Gordon Wildland Provincial Park,False,1238.49,0.4239,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-24,2024,Boreal,Northern Mixedwood,81148.23,0.9998,Bistcho,38842.74,0.4787,0.0,0.0,,False,81148.23,0.9998,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-451,2024,Rocky Mountain,Montane,0.0,0.0,,0.0,0.0,31645.08,1.0,Jasper National Park Of Canada,False,21479.58,0.6788,2,Bank Swallow; Woodland Caribou (Southern Mountain population) (Southern Mountain population)
+NBAC-2024-452,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,5111.1,1.0,Wood Buffalo National Park Of Canada,False,0.0,0.0,0,
+NBAC-2024-453,2024,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,1347.84,1.0,Wood Buffalo National Park Of Canada,False,0.0,0.0,0,
+NBAC-2024-454,2024,Boreal,Northern Mixedwood,0.0,0.0,,0.0,0.0,269.73,1.0,Wood Buffalo National Park Of Canada,False,0.0,0.0,0,
+NBAC-2024-455,2024,Boreal,Boreal Subarctic,2810.7,0.9797,Caribou Mountains,30.78,0.011,2869.02,1.0,Wood Buffalo National Park Of Canada,False,2810.7,0.9797,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-456,2024,Boreal,Northern Mixedwood,8441.82,0.3425,Caribou Mountains,1747.98,0.2071,24644.25,1.0,Wood Buffalo National Park Of Canada,False,8442.63,0.3426,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2024-56,2024,Boreal,Northern Mixedwood,8449.11,0.3467,Bistcho; Yates,3838.59,0.4543,0.0,0.0,,False,8449.11,0.3467,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-1198,2025,Boreal,Central Mixedwood,9225.9,0.6635,Red Earth,7785.72,0.8439,0.0,0.0,,False,9225.9,0.6635,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-1203,2025,Foothills,Upper Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-1241,2025,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-1251,2025,Boreal,Central Mixedwood,84.24,0.3123,East Side Athabasca River,1.62,0.0192,0.0,0.0,,False,84.24,0.3123,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-1262,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-1263,2025,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-1273,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-1285,2025,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-1303,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-1310,2025,Boreal,Central Mixedwood,9.72,0.75,West Side Athabasca River,9.72,1.0,0.0,0.0,,False,9.72,0.75,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-1315,2025,Boreal,Athabasca Plain,0.0,0.0,,0.0,0.0,40.5,1.0,Kitaskino Nuwenëné Wildland,False,0.0,0.0,0,
+NBAC-2025-1342,2025,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-1344,2025,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-1346,2025,Rocky Mountain,Subalpine,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-1382,2025,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-180,2025,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,5894.37,1.0,1,Little Brown Myotis
+NBAC-2025-467,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-468,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,2305.26,0.9743,Hubert Lake Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2025-469,2025,Boreal,Central Mixedwood,138.51,1.0,Richardson,95.58,0.6901,0.0,0.0,,False,138.51,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-470,2025,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-471,2025,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,54.27,1.0,1,Woodland Caribou (Southern Mountain population) (Southern Mountain population)
+NBAC-2025-472,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-473,2025,Grassland,Mixedgrass,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-474,2025,Boreal,Central Mixedwood,56162.16,0.9994,Cold Lake; East Side Athabasca River,49939.74,0.8892,0.0,0.0,,False,56162.16,0.9994,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-475,2025,Boreal,Central Mixedwood,5043.87,0.4987,Nipisi,4676.94,0.9273,0.0,0.0,,False,5043.06,0.4986,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-476,2025,Grassland,Mixedgrass,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-477,2025,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-478,2025,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-479,2025,Boreal,Lower Boreal Highlands,63633.6,0.9976,Red Earth; West Side Athabasca River,54660.42,0.859,0.0,0.0,,False,63633.6,0.9976,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-480,2025,Boreal,Central Mixedwood,71302.68,0.6387,Red Earth; West Side Athabasca River,49971.33,0.7008,0.0,0.0,,False,71301.87,0.6387,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-481,2025,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-482,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-483,2025,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-484,2025,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-485,2025,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-487,2025,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-488,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-489,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-490,2025,Boreal,Upper Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-491,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-492,2025,Boreal,Central Mixedwood,45833.04,0.7306,Red Earth,33844.23,0.7384,0.0,0.0,,False,45833.04,0.7306,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-493,2025,Boreal,Lower Boreal Highlands,182.25,1.0,East Side Athabasca River,165.24,0.9067,0.0,0.0,,False,182.25,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-496,2025,Boreal,Lower Boreal Highlands,359.64,1.0,West Side Athabasca River,264.06,0.7342,0.0,0.0,,False,359.64,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-497,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-498,2025,Boreal,Central Mixedwood,80.19,1.0,Red Earth,63.18,0.7879,0.0,0.0,,False,80.19,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-499,2025,Boreal,Central Mixedwood,622.08,0.8188,West Side Athabasca River,383.94,0.6172,0.0,0.0,,False,622.08,0.8188,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-500,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-501,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-502,2025,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-503,2025,Boreal,Northern Mixedwood,17662.86,1.0,Bistcho,11475.27,0.6497,0.0,0.0,,False,17662.86,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-504,2025,Boreal,Northern Mixedwood,0.0,0.0,,0.0,0.0,32715.09,0.9959,Kazan Wildland Provincial Park; Wood Buffalo National Park Of Canada,False,4342.41,0.1322,1,Little Brown Myotis
+NBAC-2025-505,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-507,2025,Boreal,Central Mixedwood,1551.15,0.3505,Cold Lake,743.58,0.4794,0.0,0.0,,False,1551.15,0.3505,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-508,2025,Boreal,Central Mixedwood,23030.73,1.0,West Side Athabasca River,13352.04,0.5797,0.0,0.0,,False,23030.73,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-509,2025,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,144.99,0.0292,Moonshine Lake Provincial Park,False,0.0,0.0,0,
+NBAC-2025-510,2025,Boreal,Central Mixedwood,560.52,0.1729,East Side Athabasca River,528.93,0.9436,0.0,0.0,,False,560.52,0.1729,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-511,2025,Boreal,Lower Boreal Highlands,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-512,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-513,2025,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-514,2025,Boreal,Upper Boreal Highlands,175.77,1.0,West Side Athabasca River,118.26,0.6728,0.0,0.0,,False,175.77,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-515,2025,Boreal,Lower Boreal Highlands,90.72,1.0,East Side Athabasca River,75.33,0.8304,0.0,0.0,,False,90.72,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-516,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-517,2025,Canadian Shield,Kazan Uplands,0.0,0.0,,0.0,0.0,27028.08,1.0,Kazan Wildland Provincial Park,False,0.0,0.0,0,
+NBAC-2025-655,2025,Boreal,Northern Mixedwood,0.0,0.0,,0.0,0.0,3692.79,1.0,Wood Buffalo National Park Of Canada,False,3692.79,1.0,1,Little Brown Myotis
+NBAC-2025-656,2025,Boreal,Lower Boreal Highlands,520.02,1.0,Caribou Mountains,0.0,0.0,520.02,1.0,Wood Buffalo National Park Of Canada,False,520.02,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+NBAC-2025-701,2025,Parkland,Central Parkland,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+NBAC-2025-959,2025,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+GWF-058-2026,2026,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+HWF-035-2026,2026,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+HWF-079-2026,2026,Boreal,Boreal Subarctic,251.91,1.0,Caribou Mountains,25.92,0.1029,251.91,1.0,Caribou Mountains Wildland Provincial Park,False,251.91,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+HWF-083-2026,2026,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+HWF-084-2026,2026,Boreal,Dry Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+HWF-094-2026,2026,Boreal,Boreal Subarctic,21695.85,1.0,Caribou Mountains,5394.6,0.2486,21673.17,0.999,Caribou Mountains Wildland Provincial Park; Wood Buffalo National Park Of Canada,False,21695.85,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+HWF-096-2026,2026,Boreal,Central Mixedwood,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+HWF-097-2026,2026,Boreal,Lower Boreal Highlands,39.69,1.0,Caribou Mountains,0.0,0.0,0.0,0.0,,False,39.69,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+LWF-081-2026,2026,Boreal,Central Mixedwood,19.44,1.0,East Side Athabasca River,19.44,1.0,0.0,0.0,,False,19.44,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+LWF-083-2026,2026,Boreal,Central Mixedwood,395.28,1.0,East Side Athabasca River,59.94,0.1516,395.28,1.0,Dillon River Wildland Provincial Park,False,395.28,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+LWF-084-2026,2026,Boreal,Central Mixedwood,85.86,1.0,East Side Athabasca River,4.05,0.0472,85.86,1.0,Dillon River Wildland Provincial Park,False,85.86,1.0,1,Woodland Caribou (Boreal population) (Boreal)
+RWF-006-2026,2026,Foothills,Upper Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
+RWF-036-2026,2026,Foothills,Lower Foothills,0.0,0.0,,0.0,0.0,0.0,0.0,,False,0.0,0.0,0,
