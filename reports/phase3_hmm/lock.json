@@ -1,0 +1,84 @@
+{
+  "primary": "diag_12",
+  "models": {
+    "diag_12": {
+      "path": "model_diag_12.npz",
+      "seed": 11,
+      "covariance": "diag",
+      "k": 12,
+      "primary": true
+    },
+    "tied_9": {
+      "path": "model_tied_9.npz",
+      "seed": 29,
+      "covariance": "tied",
+      "k": 9,
+      "primary": false
+    },
+    "full_6": {
+      "path": "model_full_6.npz",
+      "seed": 239,
+      "covariance": "full",
+      "k": 6,
+      "primary": false
+    },
+    "diag_8": {
+      "path": "model_diag_8.npz",
+      "seed": 29,
+      "covariance": "diag",
+      "k": 8,
+      "primary": false
+    },
+    "diag_1": {
+      "path": "model_diag_1.npz",
+      "seed": 11,
+      "covariance": "diag",
+      "k": 1,
+      "primary": false
+    },
+    "tied_1": {
+      "path": "model_tied_1.npz",
+      "seed": 11,
+      "covariance": "tied",
+      "k": 1,
+      "primary": false
+    }
+  },
+  "development_years": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "future_years": [
+    2024,
+    2025,
+    2026
+  ],
+  "file_sha256": {
+    "protocol.json": "fcdb8cfb77c7a65b8ef6b98f0c00eabf4713ed3ffdd1011f84c7266171e6f67c",
+    "validation_restarts.csv": "052a5636640f43d4769a5ef6102194525b1b4e0385a38b1752bc72977830fdd3",
+    "validation_fire_ll.csv": "674535f5fd50c50ab475ade01023f29c4dda6ec6ff0b75f5a3c941465c821077",
+    "fold_preprocessing.csv": "18029c1892353b4d51ae38434ab696fb2ed803d3ae4909caeb4f102e134b7f81",
+    "validation_folds.csv": "b5228af7fd67d6d991e1d5d6c8cf02e829aac0c2116b294de41fa52f6599d673",
+    "model_comparison.csv": "0e38e3d8e03d467165a0d6c3666511413f4e5b097e965a74a09fc9d69afad372",
+    "preprocessing.csv": "8f4472b2202f0e95aa4d989eb8832c03cb72dc9d27f687507f62fbfcafa77039",
+    "refit_restarts.csv": "7e30a4ced72fc2fe8bde9fcb5c085b93184021869298f441803acd3703ef8c45",
+    "default_baselines.csv": "9a4cf24b49d622e91cec69dd424a924714157bd740a2bc3191369e03687cb2b9",
+    "refit_summary.csv": "e2ec2375a5c696ed557fb6598d566ee03655ca3c5b8e9609bffa017c015dbd82",
+    "train_threshold.json": "e3141b04b001c26221c2c7219af3e60844e04c56d3da235a67658d1f0d94ce12",
+    "sensitivity.csv": "ad771daa29b9526bd9f9f8490789828ee15e86b531ef638e2de61df63f7199e6",
+    "model_diag_12.npz": "fd26503306f2eebd14a1806eaffb8f8a9d8b8b3528b31c9ae38258953b679767",
+    "model_tied_9.npz": "9d93cae5a7251566783458094509c10a4de50ba3fea78cd42cd070147423f85f",
+    "model_full_6.npz": "084e69aabe5fc56f6d10c5aa635442e8906e7a5537c7a65d7a74b08fdac871ea",
+    "model_diag_8.npz": "b15379ea215c8808eec799385865b02d098f16c757c54b2b0238a1daddd4c3e6",
+    "model_diag_1.npz": "97905b397374b116f468b92b7f21d06c71c84496aff3b8e16ccc33a726f0292c",
+    "model_tied_1.npz": "1d96c78a0ba4594aaa761e3690ff86a747fae9b2cf20f67443fa3a00a092cf25"
+  },
+  "comparison": "best validation in each covariance family, highest validation with >=3 eligible per fold, one-state references and primary with transition rows replaced by training state frequencies",
+  "selection_code": {
+    "freeze.py": "ee6c233cc7cdd607667e1609d7a96a6e36cd2244d2d2fa8461fee8b04117c92e",
+    "selection.py": "b9b1b25ad3c0c4b05ff64610ca55add7509b6f2afaf857de7350729b4ca038e9",
+    "sensitivity.py": "70f9a6b9b23d9301ab572df441fd518dedfb2a6ada6dd30d2db1e39ff4acfa84"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "primary": "diag_12",
+  "sha256": {
+    "state_restarts.csv": "0ad300d13d2a7cd0b7726563a6d4c6e022ba13c847af106fb9262d6a37e16227",
+    "state_profiles.csv": "0fdaed18ad56c5a87ca6df1b8d727a3873eda5644fe2f1f703b0367a7b56b2e1",
+    "transitions.csv": "81beeb99507b9482e67b41658f0ca947d77cec6233a0fa6fbc7ee0c7d9b6e677",
+    "state_pairs.csv": "088636b91e501bb31928ac3323f7b2aa686095124c700362ebe65d3a30f7e359",
+    "state_means_z.csv": "5ab68d3dd65c21af8c87e7ade6da218b2d0bb652d30e1190bcb416a10591b47d",
+    "state_sd_z.csv": "d5ef0293b146c507fde6b24dfc40e3ecd98a79dbbfcda7e899cef0641eb2f92b",
+    "crosswalk_12_to_8_counts.csv": "fa6261f78ffc872fa0cde3f84229d16c78be1716f39d5d00b157d716a57aab28",
+    "spatial_overlap.csv": "4621ce0d6a05bdb39e53b89afbafee19493a0f5e4b7173d62ff67581486b6031",
+    "ll_by_fire.csv": "aea94a50e36d0d8ea6f9410beaad8d0a3434af86a794f63716860a1225471da7",
+    "likelihood.csv": "82262bf337ee538791bf9d8533487e20fb99fba9cebac1c0678649ec2e906e7b",
+    "diagnostic_scores.csv": "b868f9d56191d07ee9dfa68274e3a8e844feb4085cf9a301ef3b0b92d298a77e",
+    "contrasts.csv": "70124489ac96bc5c569a6f403eb630df548171ce7f237b4a967fa350f7e78b4f",
+    "occupancy.csv": "6d0d67f1d335084043bbc3594039202dc54ba5e683afc4c712dfeca807fefeff",
+    "calibration.csv": "6bc88c0843e2479256bff2995369a3d72ac645ce246d6897ddc35ecb83513b66",
+    "input_drift.csv": "2346034c1f52b1fd8c8f1b753e170315449b142d1319494361889271f73d8d73",
+    "states_12h.parquet": "d3d97086a66736724c00d6fc460a2a0338f09509ed4da79d561f8b0138ed1c43",
+    "diagnostic_pairs.parquet": "7b8d06771df3824f7fb3dfc36d0b1b9b8bbd54f13f36a129fcb63c4c55465d07",
+    "pixel_state_keys.parquet": "ce4d46b28d4bf896e0b643ffb62ffb15bd363b8669d3ddb26294dc23881bf801",
+    "forecast_lock.json": "5c2cd6dcd52bd6e91d5c82f7ee4c925cff5f37ed4c3a7459135e7cf1248af3dd"
+  },
+  "code": {
+    "metrics.py": "c796e5b2c55f291ae2af1661d07ac0561d1cb484dd534655323245d5dee6e67c",
+    "geography.py": "cd60b52c195f389804be34825f75d53f7c87db517efe3253c6406388dd524e3d",
+    "stability.py": "19a8f56ac3f12317e6d014198a764c65dfd62bd20554e0143cf376a8d1105b78",
+    "evaluate.py": "fb41f65c317ee646f025e0d91fd49e125725ebb15d671f9341e2899c39ee2cde"
+  },
+  "spatial_inputs": {
+    "alberta_90m_pixel_sample_2020_2026.parquet": "3e65f2fdc4737faf3d88e20e1bb1297036e27c1d3e5c4ad384a56dceb2cb8e4d",
+    "alberta-2020-12h.parquet": "6976ba59873d1beafc3b26cb45c4df024eba8889848241dc366a638e105fdc6d",
+    "alberta-2021-12h.parquet": "3c75ab8ca24752df9b0748bd832ebaf04f79df7fe4018bbdad918330ce11f70a",
+    "alberta-2022-12h.parquet": "acca99d498881ec135b65e0b3bfad94a21f9b2b8557e1c8d374ec89761393fc4",
+    "alberta-2023-12h.parquet": "39758cc6fa69db90d76780eec0556075f3bdf5cc47674af8eb2d9bbb4ae2b404",
+    "alberta-2024-12h.parquet": "fd5bcff4c77f1357fba1b1929a79706035680e33dec8e332e772cab95321df84",
+    "alberta-2025-12h.parquet": "3520ddf38507cf3db245943432d90a221da964964dfc3c0bac772a0c00262a72",
+    "alberta-2026-12h.parquet": "321d536da6dca54d8cf445ed3e9ef2337761302246e10563ed64cd83a91619b7"
+  },
+  "training_steps": 7890,
+  "holdout_steps": 6355,
+  "training_fires": 154,
+  "holdout_fires": 160,
+  "state_rows": 14245,
+  "pixel_rows": 235307,
+  "diagnostic_rows": 13931,
+  "paired_draws": 2000,
+  "resample_seed": 2026
+}

@@ -1,0 +1,10 @@
+{
+  "next_step_area_above_ha": 875.61,
+  "definition": "strictly above the training 90th percentile of noninitial delta_area_ha",
+  "reference": "within-fire persistence, constant training prevalence and fixed logistic regression",
+  "features": "same transformed step through t only",
+  "operating_point": "highest training F1 on expanding out-of-fold predictions for each probabilistic model",
+  "cv_thresholds": "locally estimated within each training fold, no target labels cross a fire boundary",
+  "uncertainty": "paired whole-fire bootstrap, 2000 draws, seed 2026",
+  "spatial_check": "report a sensitivity subset excluding whole test fires sharing any 90 m arrival cell with training"
+}

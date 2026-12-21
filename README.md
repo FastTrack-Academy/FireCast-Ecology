@@ -64,13 +64,17 @@ Because every 90 m burned cell has a reconstructed 12-hour arrival step `t` (`la
 - **`scripts/09_build_phase2_dataset.py` & `10_export_90m_pixel_sample.py`**: Validated **`data/processed/alberta_fires_ecology_biodiversity_2020_2026.parquet`** (**314 fires × 79 cols**) and exported a portable **235,307-pixel stratified 90 m sample** (**`alberta_90m_pixel_sample_2020_2026.parquet`**, 17.9 MB) so students can run Phases 3 & 4 immediately after cloning without downloading 1.2 GB of raw rasters.
 - **Handover & Web Packaging (`DONE ✓`)**: Packaged standalone **FireCast-Eco** Next.js frontend in `web/` (configured via root `netlify.toml`) and generated the 5-page handover PDF & SVG figures (`scripts/11_build_handover_docs.py`).
 
-### Current Status & Upcoming Phases (`NEXT → Phases 3–6`)
+### Phase 3A Gaussian HMM
+
+Open the [executed notebook](notebooks/03_Alberta_Gaussian_HMM.ipynb) or its [offline HTML review](notebooks/03_Alberta_Gaussian_HMM.html). The [model report](reports/phase3_hmm/README.md) lists the fitted parameters, diagnostics, state probabilities and reproduction commands. Review the [data audit](docs/phase12-audit/README.md) for the corrected precipitation fields and retrospective source limitations.
+
+### Current Status & Upcoming Phases
 
 | Phase | Status | Focus & Key Deliverables |
 | :--- | :---: | :--- |
 | **Phase 1** | `DONE ✓` | 12h fire progression geometry, Copernicus GLO-90 terrain & Open-Meteo ERA5 weather/drought (`14,245 × 79`) |
 | **Phase 2** | `DONE ✓` | NRCan Land Cover, Landsat 8/9 `dNBR` & multi-yr `NDVI` recovery, refugia, ECCC Caribou/CPCAD/SARA overlays & 235k pixel sample |
-| **Phase 3** | **`NEXT →`** | Fit 12h Gaussian HMM on **2020–2023** (`K ∈ {3..6}` via BIC); benchmark causal next-12h Extreme-Growth prediction on **2024–2026** (AUROC, F1, Brier); project `S(t)` & `P(Extreme_t)` onto 90 m pixels |
+| **Phase 3** | **First fit complete** | Validated 48 Gaussian HMM configurations within **2020–2023** and evaluated frozen models on **2024–2026**. The 12-state diagonal fit, filtered and smoothed probabilities, retrospective growth benchmark and sample pixel lookup are available. Live forecasting still needs as-of inputs. |
 | **Phase 4** | `TODO` | `GroupKFold(fire_id)` XGBoost/LightGBM + SHAP ablation (*Controls* vs. *Controls + HMM*) for `dNBR`, 2-yr `NDVI` recovery & refugia; compute **BRPI** triage rankings & 2025–2026 scar failure forecasts |
 | **Phase 5** | `TODO` | Upgrade `web/` (**FireCast-Eco**) with Alberta 2020–2026 fires, Phase 3 12h HMM, map toggles (`dNBR`, Caribou, BRPI), NDVI curves & Netlify deploy |
 | **Phase 6** | `TODO` | *STEM Fellowship Journal* manuscript, BDC Research Poster (with Netlify QR code), and 3-Minute Thesis (3MT) pitch |

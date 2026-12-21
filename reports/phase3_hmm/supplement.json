@@ -1,0 +1,22 @@
+{
+  "artifacts": {
+    "evaluation.json": "c18c336205d8331f0bdb741f2db17fe5eb820a0b6d583044dde8e491d3629a63",
+    "train_inputs.npz": "ccb46ccba2f4ff2620a941b4fda7f8c2a17575639f49130f63c589ab6c0198ad",
+    "holdout_inputs.npz": "bb2cdfe3853a958be9aa9fbef68dd10d1a58b5bb1dec03a9394115ea8afc3b0f",
+    "split_manifest.csv": "9b91e63cbf3e9d8e6de92ff2683bc3c8e83134714c202c585d01964a3e2a3b19",
+    "area_by_state.csv": "edd933a71bdef859a9aa4f38e975df4cee27a560806afc40808d88f5d93787dd",
+    "area_by_fire_state.csv": "e2fd81bb20e4a122fb8c7e1466f33c671dfd4c01ef0c95bbd9a77c209e3c593d",
+    "pixel_growth_state.parquet": "1c056362b476bf9d50db14c2a75d1aff667e68fb21f51a8128813b0ccddaebf6",
+    "state_omissions.csv": "fd6fcb489ba4cc32bb5902cb6569b82f8941a6f8e5f0a1cc16be1aede091ad33",
+    "training_omissions.csv": "fee6f4091cb284d7d5aaa00208e88a72448722e25006bfb2ae4cd04fcb0fc69a",
+    "training_stability.csv": "0f636999f8b5cd46efb188cd9dc15b5b40641e0707865c11cfbd260cbf73087c",
+    "training_stability_counts.csv": "c5efd8b57cf9c9e43c41b8ed38e123a32937a88a92e3c95b68392f9867ae6d12",
+    "weather_sensitivity.csv": "775b80ef15366ee476e1e0aaa0277169e60b5fe4da2e45f7b1d233b80ce33361"
+  },
+  "postprocessing": {
+    "export_review.py": "4b0dd4db47a6266b2c6fedb53588d745678fc83cfe0e80b8412fd0bf26a397e5",
+    "footprint.py": "5a5b8ec00df23ce1d347e8a53b88bbfa2e01ffdfc4dd3556fb0f343f32ee96d5",
+    "robustness.py": "607caf88acf16af6a9e88a25d7d2f8fadaf3d0a0f3378e3cdf575336ea46caa4",
+    "figures.py": "9f5d81267ab0f6a1547a20b3fee95231559ad0883152be46b73d82c406b73d30"
+  }
+}

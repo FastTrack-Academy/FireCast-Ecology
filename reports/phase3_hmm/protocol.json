@@ -1,0 +1,86 @@
+{
+  "code_sha256": {
+    "data.py": "d4bc01521f6c32a58c62714e229c05a7ec3f29c761ebca8da8a5739e09c8adf2",
+    "model.py": "70e895baf0edad0599aa77e339a359a1a11194b2d357dbab3605466e638565cd",
+    "search.py": "52176d2ab695dcd365f2c7b218c633990904df1eacfb81e0884deb7123fb87ca"
+  },
+  "covariance": [
+    "tied",
+    "diag",
+    "full"
+  ],
+  "data_sha256": {
+    "alberta_12h_hmm_ready_2020_2026.parquet": "24b4f8c389ec1116758eeb23e9f8a20965e3b67720e51584fedf353dbda5c553",
+    "weather_hour_ending.parquet": "d50dc2ec51c7fe0e2b1633c8caf9772b0ae27206e86397b6d49e4a57562b8a19"
+  },
+  "development": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "extra_refit_seeds": [
+    167,
+    191,
+    211,
+    239,
+    271,
+    307
+  ],
+  "features": [
+    "area",
+    "shift",
+    "hotspots",
+    "vpd",
+    "gust",
+    "rain7",
+    "slope"
+  ],
+  "k": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16,
+    18,
+    20
+  ],
+  "min_converged": 3,
+  "options": {
+    "cap": 240,
+    "floor": 0.04,
+    "tol_per_step": 1e-05
+  },
+  "rule": "In both forward folds require >=3 converged restarts, >=1 with training support. Choose the supported restart with highest training likelihood. Rank by mean of the two validation LL/interval scores. Shortlist within one paired cluster SE of the best, choose fewest free parameters, then higher validation LL. On development refit require >=1 supported and >=6 converged of 12 starts. Use training LL to choose the final restart. No outer score affects selection.",
+  "seeds": [
+    11,
+    29,
+    47,
+    71,
+    101,
+    137
+  ],
+  "validation": [
+    2022,
+    2023
+  ],
+  "versions": {
+    "hmmlearn": "0.3.3",
+    "joblib": "1.6.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.8.0"
+  }
+}

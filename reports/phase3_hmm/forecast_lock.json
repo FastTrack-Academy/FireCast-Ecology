@@ -1,0 +1,32 @@
+{
+  "reference": {
+    "coefficients": [
+      4.852723509167705,
+      -0.018067901562448856,
+      0.26053424852405943,
+      0.22547565252805485,
+      -0.004885615652840396,
+      -0.0199446798326311,
+      0.08563642654423163
+    ],
+    "intercept": -6.949518689398973,
+    "prevalence": 0.0999224405377456,
+    "cut_ha": 875.61
+  },
+  "decision_thresholds": {
+    "hmm": 0.4810318581457922,
+    "logistic": 0.3397990698539348,
+    "persistence": 0.5,
+    "prevalence": 0.10038058991436727
+  },
+  "rule": "event if score >= decision threshold",
+  "event": "delta_area_ha(t+1) strictly greater than cut_ha",
+  "sha256": {
+    "lock.json": "32bf6a4809a210a583c5ecb93c6d2425988536ab7f16fcaa930188b27baa0e5c",
+    "oof_decisions.csv": "add9edb555dc8c752a5584bb46788b683b64ab44479ee697d83a8497602cf510"
+  },
+  "code": {
+    "forecast.py": "b71978614d58424f9f21d1012ea866f46f0979e6c00f34f0ad99ba66cebf96d7",
+    "inference.py": "466cb7eec7e8aa3f9c4aaff9678b9f4d2960cbbf83548310cbd1c5aee9c7c4b4"
+  }
+}
